@@ -1,0 +1,139 @@
+<TEI.2 >
+    <teiHeader >
+        <fileDesc >
+            <titleStmt >
+                <title  level='m' type='main'> The <placeName  key='Salamis'>Salamis</placeName> Decree</title>
+                <author >Michael Arnush</author>
+            </titleStmt>
+            <editionStmt >
+                <edition >A new edition, with notes, aimed at both scholarly and lay readers.</edition>
+                <respStmt >
+                    <resp >Based on the</resp>
+                    <name  id='diplomatic'>Diplomatic Text</name>
+                    <resp >Edited by</resp>
+                    <name  id='editor'>Michael Arnush</name>
+                    <resp >After the work of</resp>
+                    <name  id='wadegery'>Wade-Gery, CQ 40 (1946) 101-4</name>
+                    <name  id='luria'>Luria, Kadmos, 3 (1964) 88-107</name>
+                    <name  id='meritt'>Meritt, Hesp. 10 (1941) 307-1</name>
+                    <name  id='wilhelm'>Wilhelm</name>
+                </respStmt>
+            </editionStmt>
+            <extent >under 1Mb</extent>
+            <publicationStmt >
+                <publisher >
+                    <orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+                    <xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+                </publisher>
+                <authority >
+                    <name >A. Mahoney and R. Scaife, edd.</name>
+                </authority>
+            </publicationStmt>
+            <seriesStmt >
+                <title >Dēmos: Classical Athenian Democracy</title>
+                <respStmt >
+                    <resp >
+                        <persName >C.W. Blackwell, ed.</persName>
+                    </resp>
+                </respStmt>
+            </seriesStmt>
+            <sourceDesc >
+                <p >File created electronically.</p>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc >
+            <refsDecl >
+                <p />
+            </refsDecl>
+            <variantEncoding  location='internal' method='parallel-segmentation'/>
+        </encodingDesc>
+        <profileDesc >
+            <langUsage >
+                <language  id='eng'>English</language>
+                <language  id='lat'>Latin</language>
+                <language  id='grc'>Greek in Beta Code</language>
+                <language  id='xgr'>Transliterated Greek</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc >
+            <change >
+                <date >May 10, 2004</date>
+                <respStmt >
+                    <name >Christopher W. Blackwell</name>
+                    <resp >markup</resp>
+                </respStmt>
+                <item >Conforming XML Markup to Demos' standard.</item>
+            </change>
+            <change >
+                <date >August 7, 2003</date>
+                <respStmt >
+                    <name >Christopher W. Blackwell</name>
+                    <resp >markup</resp>
+                </respStmt>
+                <item >Initial XML Markup</item>
+            </change>
+        </revisionDesc>
+    </teiHeader>
+    <text  lang='eng'>
+        <body >
+            <div  lang='grc' n='Text' type='section'>
+                
+                <l  lang='grc' n='1'>ἔδοχσεν τ?ι δέμοι· τ<add >ὸς ἐ Σ</add>αλαμ<add >ῖνι κλερόχ</add>ος</l>
+                <l  lang='grc' n='2'>οἰκ?ν ἐᾶ σαλαμῖνι <gap  extent='5' reason='lost'/>λεν <gap  extent='7' reason='lost'/>
+                    <add >Ἀθέ]νε-</add>
+                </l>
+                <l  lang='grc' n='3'>σι τελ?ν καὶ στρατ<add >εύεσθ</add>αι ⋮ τ<add >ὰ δ᾽ ἐ Σαλαμῖνι</add> μ-</l>
+                <l  lang='grc' n='4'>ὲ μι<add >σθ</add>?ν, ἐὰ μὲ οἰκ<gap  extent='7' reason='lost'/>ο<gap  extent='1' reason='lost'/>
+                    <add >μισθόμενο</add>
+                    <gap  extent='1' reason='lost'/>
+                    <add >⋮ ἐ</add>ὰ </l>
+                <l  lang='grc' n='5'>ν δὲ μισθ?ι, ἀποτί<add >νεν τὸ μισθόμενον καὶ τὸ</add> μ-</l>
+                <l  lang='grc' n='6'>ισθ?ντα
+                    Ε῾κάτε<add >ρον </add>
+                    <gap  extent='19' reason='lost'/>
+                </l>
+                <l  lang='grc' n='7'>ἐς δεμόσιο<add >ν · ἐσπράτενεν δὲ τὸν ἄ</add>-</l>
+                <l  lang='grc' n='8'>ρχο<add >ν</add>τα, ἐὰν <add >δὲ μέ, εὐθ</add>ύ<add >νεσθαι · τ</add>-</l>
+                <l  lang='grc' n='9'>ὰ δὲ <add >
+                        *</add>ὅπλα π<add >αρέχες</add>αθα<add >ι αὐτὸς
+                        · τ</add>-</l>
+                <l  lang='grc' n='10'>
+                    <add >ριάκ</add>οντα · δρ<add >αχμ?ν ⋮</add>
+                    Ο῾<add >πλισμένο</add>-</l>
+                <l  lang='grc' n='11'>ν δὲ <add >τ</add>ὸν ἄρχοντ<add >α τὰ
+                        Ο῞πλα κρίν</add>-</l>
+                <l  lang='grc' n='12'>εν ⋮ <add >ἐπ</add>ὶ τ?ς β<add >ο</add>λ?<add >ς</add>
+                    <gap  extent='11' reason='lost'/>
+                </l>
+            </div>
+            <div  lang='eng' n='Context' type='section'>
+                    <head >Context</head>
+                     <p >Title: 
+                        <placeName  key='Salamis'>Salamis</placeName> Decree</p>
+                     <p >Find Spot: 
+                        <placeName  key='Acropolis, Athens'> Acropolis</placeName>
+                    </p>
+                     <p >Location: Epigraphical Museum, inv. EM 6798+6815+12936, AM 7021</p>
+                    <p >Description: Seven marble fragments, five of them conjoined, of a horizontally tapered stele. The text is
+                        inscribed on the horizontal face. Min. H. 0.219m. Min. L. 0.976m.</p>
+                    <p >Letter Forms: Archaic letters, including tailed rho, three-bar sigma. Stoichedon on ll. 1-6.</p>
+                    <p >Images: Kirchner, IIA.2,13; Austin pl.4; Schweigert, Hesp. 7 (1938) 265 (new frag.); Meritt, Hesp. 10
+                        (1941) 305; Matthaiou Horos 8-9 (1990-91) [1993] 11 (facsimile); CSAD <xref  n='http://www.csad.ox.ac.uk/CSAD/Images/00/Image07.html' type='url'>http://www.csad.ox.ac.uk/CSAD/Images/00/Image07.html</xref>
+                    </p>
+                    <p >Date: 
+                        <dateRange  from='-510' to='-500'>ca. 510-500 BCE</dateRange> (Raubitschek, <title >DAA</title>,
+                        suggests <dateRange  from='-490' to='-480'>490-480 BCE</dateRange>)</p>
+            </div>
+            <div  lang='eng' n='Bibliography' type='section'>
+                <head >Bibliography</head>
+                <p >
+                    <title >IG</title> 1 s p.57; <title >IG</title> 1.2.1 + p.302f.; <title >IG</title> 1.3.1 and fasc. 2,
+                    935; Tod <title >GHI</title> 11; ML 14; <title >SEG</title> x.1; Wilhelm, Sitzb. Wien. 217.5 (1939)
+                    5-11; Meritt, <title >Hesp.</title> 10 (1941) 307-1; Wade-Gery, <title >CQ</title> 40 (1946) 101-4;
+                    Guarducci, <title >RF</title> 76 (1948) 238-43; Luria, <title >Kadmos</title>, 3 (1964) 88-107;
+                    Fornara 1983, no. 44; Hansen, <title >Hermes</title> 115 (1985) 500; Matthaiou <title >Horos</title>
+                    8-9 (1990-91) [1993] 9-14 (new fragment).</p>
+            </div>
+        </body>
+    </text>
+</TEI.2>

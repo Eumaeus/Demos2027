@@ -1,0 +1,86 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+			<titleStmt >
+				<title >Lysias</title>
+				<author >David D. Phillips</author>
+				<sponsor >
+				<persName >Adriaan Lanni, ed.</persName>
+					<name >Athenian Law in its Democratic Context</name>
+					<orgName >Center for Hellenic Studies On-line Discussion Series</orgName>
+				</sponsor>
+			</titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dē mos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >March 27, 2003</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >initial markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  type='ancientAuthor'>Lysias</name></head>
+
+<p >This article was originally written for the online discussion series <soCalled >Athenian Law in its Democratic Context,</soCalled> organized by Adriaan Lanni and sponsored by Harvard University’s <xref  n='http://chs.harvard.edu' type='url'>Center for Hellenic Studies</xref>.</p>
+
+<p ><name  type='ancientAuthor'>Lysias</name> son of <name  type='person'>Cephalus</name> (<dateRange  from='-459' to='-380'>459/8-post 380</dateRange>) was a <xref  n='metic' type='xref'>metic</xref> (a resident alien) whose father moved to <placeName  key='Athens'>Athens</placeName> from <placeName  key='Syracuse'>Syracuse</placeName> at the invitation of <name  type='person'>Pericles</name>. As a teenager he moved to <placeName  key='Thurii'>Thurii</placeName>, where he studied rhetoric; he was banished after the Sicilian expedition ended in disaster and returned to <placeName  key='Athens'>Athens</placeName>, where he and his brother <name  type='person'>Polemarchus</name> prospered as owners of a shield-making business.</p>
+
+<p >When the <xref  n='Thirty Tyrants' type='xref'>Thirty Tyrants</xref> came to power in <dateRange  from='-404' to='-403'>404/3</dateRange>, they seized the brothers’ assets and put <name  type='person'>Polemarchus</name> to death; <name  type='ancientAuthor'>Lysias</name> barely escaped to <placeName  key='Megara'>Megara</placeName>. Upon the restoration of the democracy in <date  value='-403'>403</date>, <name  type='ancientAuthor'>Lysias</name> was awarded Athenian <xref  n='citizenship' type='xref'>citizenship</xref> by a decree of <name  type='person'>Thrasybulus</name> rewarding <xref  n='metics' type='xref'>metics</xref> who had aided the return of the exiled democrats; but the decree was soon repealed, and <name  type='ancientAuthor'>Lysias</name> returned to metic status. Also in <date  value='-403'>403</date> <name  type='ancientAuthor'>Lysias</name> prosecuted the former tyrant <name  type='person'>Eratosthenes</name> for the killing of <name  type='person'>Polemarchus</name>. The verdict in the trial is unknown; but the speech <name  type='ancientAuthor'>Lysias</name> delivered, <bibl  author='Lysias' n='Lys. 12' work='Lys. 12'><soCalled >Against Eratosthenes</soCalled> (12)</bibl>, is one of the most important sources we have for the reign of the <xref  n='Thirty Tyrants' type='xref'>Thirty</xref>, as is <bibl  author='Lysias' n='Lys. 13' work='Lys. 13'><soCalled >Against Agoratus</soCalled> (13)</bibl>, written by <name  type='ancientAuthor'>Lysias</name> for another litigant.</p>
+
+<p >From <date  value='-403'>403</date> to his death <name  type='ancientAuthor'>Lysias</name> worked as a professional speechwriter. Of the hundreds of speeches ascribed to <name  type='ancientAuthor'>Lysias</name> in antiquity, 35 survive today; in addition we have a number of fragments. <name  type='ancientAuthor'>Lysias</name> composed speeches dealing with a wide variety of issues, ranging from <xref  n='homicide' type='xref'>homicide</xref> (<bibl  author='Lysias' n='Lys. 1' work='Lys. 1'>1</bibl>, <bibl  author='Lysias' n='Lys. 12' work='Lys. 12'>12</bibl>, <bibl  author='Lysias' n='Lys. 13' work='Lys. 13'>13</bibl>) to intentional wounding (<bibl  author='Lysias' n='Lys. 13' work='Lys. 13'>3</bibl>, <bibl  author='Lysias' n='Lys. 14' work='Lys. 14'>4</bibl>), slander (<bibl  author='Lysias' n='Lys. 10' work='Lys. 10'>10</bibl>), <term ><xref  n='law_glossary@dokimasia' type='xref'>dokimasiai</xref></term> (<bibl  author='Lysias' n='Lys. 26' work='Lys. 26'>26</bibl>, <bibl  author='Lysias' n='Lys. 31' work='Lys. 31'>31</bibl>), and a disability pension (<bibl  author='Lysias' n='Lys. 24' work='Lys. 24'>24</bibl>). <name  type='ancientAuthor'>Lysias</name>’ prose was widely admired in antiquity for its <term >charis</term> (grace, pleasantness) and <term >ethopoiia</term> (portrayal of the speaker’s character). (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+<byline >David D. Phillips</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

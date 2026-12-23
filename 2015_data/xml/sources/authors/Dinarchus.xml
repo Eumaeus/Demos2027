@@ -1,0 +1,72 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dinarchus</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  type='ancientAuthor'>Dinarchus</name></head>
+<p ><dateRange  from='-360' to='-290'>c.360-c.290 BCE</dateRange> (source: <bibl  n='OCD3'><title >OCD</title><edition >3</edition></bibl>). <name  type='ancientAuthor'>Dinarchus</name> was an orator who made his career in <placeName  key='Athens'>Athens</placeName> (see <name  n='oratory' type='ancientGenre'>Oratory</name>). He was born in <placeName  key='Corinth'>Corinth</placeName> and so, as a resident alien or <soCalled >metic</soCalled> (<foreign  lang='grc'>μέτοικος</foreign>), he was not eligible to speak publicly in the <xref  n='Assembly' type='xref'>Assembly</xref> or the <xref  n='lawcourt' type='xref'>courts</xref>. So, when a speech by <name  type='ancientAuthor'>Dinarchus</name> is cited as evidence, it should be understood that this was a speech he wrote for an Athenian <xref  n='citizenship' type='xref'>citizen</xref> to deliver before a jury or in the <xref  n='Assembly' type='xref'>Assembly</xref>. He came to prominence in <date  value='-324'>324</date> or <date  value='-323'>323</date>, when he wrote a speech prosecuting the orator <name  type='ancientAuthor'>Demosthenes</name> for having allegedly taken bribes from the Macedonian <name  type='person'>Harpalus</name> (see <bibl  author='Dinarchus' n='Din. 1' work='Din. 1'>Din. 1</bibl>); two other speeches by him also relate to this trial (see <bibl  author='Dinarchus' n='Din. 2' work='Din. 2'>Din. 2</bibl>, <bibl  author='Dinarchus' n='Din. 3' work='Din. 3'>Din. 3</bibl>) (source for date: <bibl >J. O. Burtt, <title >Minor Attic Orators</title> [Cambridge, Mass.; Loeb, 1980] 165</bibl>). (See also the genre of <name  n='oratory' type='ancientGenre'>Oratory</name>.)</p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+</body>
+</text>
+</TEI.2>

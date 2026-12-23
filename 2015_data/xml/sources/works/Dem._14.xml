@@ -1,0 +1,79 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dem. 14</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+<date >November 25, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+<item >Polished Markup</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+
+<head ><bibl  author='Demosthenes' n='Dem. 14' work='Dem. 14'>Dem. 14</bibl></head>
+<p >(<name  type='ancientAuthor'>Demosthenes</name>, <title >On the Navy-Boards</title>; see also <name  n='oratory' type='ancientGenre'>Oratory</name>). In <date  value='-354'>354 BCE</date>, a topic of debate in the Athenian <xref  n='Assembly' type='xref'>Assembly</xref> was whether or not to go to war against <placeName  key='Persia'>Persia</placeName>. <placeName  key='Athens'>Athens</placeName> had recently settled a war, the so-called <soCalled >Social War</soCalled>, in which <placeName  key='Rhodes'>Rhodes</placeName>, <placeName  key='Cos'>Cos</placeName>, and <placeName  key='Chios'>Chios</placeName> revolted against Athenian control. During this war, rumors came to <placeName  key='Athens'>Athens</placeName> that <placeName  key='Persia'>Persia</placeName> was making naval preparations. This news caused a great deal of concern, and led to talk of a Greek alliance, organized by <placeName  key='Athens'>Athens</placeName>, waging war against <placeName  key='Persia'>Persia</placeName>. This speech, <name  type='ancientAuthor'>Demosthenes</name>’ first speech before the <xref  n='Assembly' type='xref'>Assembly</xref>, argues against an immediate declaration of war, but proposes a program of military preparation. His particular suggestion was a reform of the <xref  n='Money' type='xref'>trierarchy</xref>, the means by which individual Athenians (or small groups of citizens) undertook the maintance of a warship on the city’s behalf (see the article on  <xref  n='Liturgies' type='xref'>Liturgies</xref>). <placeName  key='Athens'>Athens</placeName> did not declare war on <placeName  key='Persia'>Persia</placeName>, but did not adopt <name  type='ancientAuthor'>Demosthenes</name> ’ suggestions either. (Source: <bibl >J.H. Vince, <title >Demosthenes I</title> [Cambridge, Mass.; Loeb Classical Library; 1930] 380-81</bibl>). </p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+
+</body>
+</text>
+</TEI.2>

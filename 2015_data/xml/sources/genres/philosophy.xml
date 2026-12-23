@@ -1,0 +1,77 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Philosophy</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >November 20, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Refining Tagging</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  n='philosophy' type='ancientGenre'>Philosophy</name></head>
+<p >The genre of <name  n='philosophy' type='ancientGenre'>philosophy</name>, in antiquity, was much broader in its scope than the modern discipline of the same name. Ancient philosophy dealt not only in ethics, metaphysics, and logic (the stuff of more recent philosophy), but also in the natural sciences, psychology, and political science (theory and practice). When attempting to use a work of ancient philosophy as a source for Athenian Democracy, it is important to distinguish between speculative works and descriptive ones. Speculative works (like many of <name  type='ancientAuthor'>Plato</name>’s dialogues) describe hypothetical or idealized institutions; descriptive works, like many of <name  type='ancientAuthor'>Aristotle</name>’s, try to describe institutions as they actually were.</p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

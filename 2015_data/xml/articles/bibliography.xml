@@ -1,0 +1,93 @@
+<TEI.2 >
+	<teiHeader >
+		<fileDesc >
+			<titleStmt >
+				<title >Bibliography</title>
+				<author >Christopher W. Blackwell</author>
+			</titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+
+		<encodingDesc >
+		 <refsDecl >
+				<p />
+		 </refsDecl>
+		</encodingDesc>
+
+		<profileDesc >
+			<langUsage >
+				<language  id='en'>English</language>
+				<language  id='la'>Latin</language>
+				<language  id='grc'>Greek</language>
+			</langUsage>
+		</profileDesc>
+
+		<revisionDesc >
+
+			<change >
+			 <date >January 27, 2003</date>
+			 <respStmt ><name >Christopher W. Blackwell</name>
+			 <resp >markup</resp></respStmt>
+			 <item >File created.</item>
+			</change>
+		</revisionDesc>
+	</teiHeader>
+
+<text  lang='en'>
+<body >
+
+<div0  id='Summary' n='Summary' type='Summary'>
+<head >Summary</head>
+
+<p >This is a bibliography of secondary works cited in <title >Dēmos</title> articles.</p>
+
+</div0>
+
+<div0  id='Bibliography' n='Bibliography' type='Section'><head >Secondary Works Cited</head>
+
+<list  rend='numbered'>
+
+<item ><bibl  primary='NO'>John Boardman, Jasper Griffin, Oswyn Murray, <title >Oxford History of the Classical World</title> (Oxford, 1986) [<title >OHCW</title>]</bibl>.</item>
+
+<item ><bibl  primary='NO'>J.A. Cook, trans., M.H. Hansen, <title >The Athenian democracy in the age of Demosthenes : structure, principles, and ideology</title> 2nd edition (Oxford, 1991)</bibl>.</item> 
+
+<item ><bibl  primary='NO'>G. Crane, ed., Perseus Encyclopedia, <term >s.v.</term> <soCalled ><name  type='person'>Lysias</name></soCalled></bibl>.</item>
+
+<item ><bibl  primary='NO'>Victor Ehrenberg, <title >The Greek State</title>, 2nd English Edition (Methuen, 1969) 31</bibl>.</item>
+
+<item ><bibl  primary='NO'>A.W. Gomme, <title >The Population of <placeName  key='Athens'>Athens</placeName> in the Fifth and Fourth Centuries B.C.</title> (Blackwell, 1933) 26</bibl>.</item>
+
+<item ><bibl  primary='NO'>E. M. Harris, <title >Aeschines and Athenian Politics</title> (Oxford, 1995)</bibl>.</item>
+
+<item ><bibl  primary='NO'>S. Hornblower and A. Spawforth edd., <title >The Oxford Classical Dictionary</title>, 3rd Edition (Oxford, 1996) [<title >OCD</title><edition >3</edition>]</bibl>.</item>
+
+<item ><bibl  primary='NO'>P.J. Rhodes, <title >Aristotle: the Athenian Constitution</title> (Penguin, 1984)</bibl>.</item>
+
+<item ><bibl  primary='NO'>P.J. Rhodes, <title >Commentary on the Aristotelian <title >Athenaion Politeia</title></title> (Oxford, 1993)</bibl>.</item>
+
+
+</list>
+
+</div0>
+
+</body>
+</text>
+</TEI.2>

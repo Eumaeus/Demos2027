@@ -1,0 +1,78 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dem. 4</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >November 25, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Polishing Markup</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+
+<head ><bibl  author='Demosthenes' n='Dem. 4' work='Dem. 4'>Dem. 4</bibl></head>
+<p >(<name  type='ancientAuthor'>Demosthenes</name>, <title >First Philippic</title>, see also <name  n='oratory' type='ancientGenre'>Oratory</name>). This is a speech that <name  type='ancientAuthor'>Demosthenes</name> gave at a meeting of the <xref  n='Assembly' type='xref'>Assembly</xref>, and then published later. He delivered this speech sometime before <date  value='-351'>351 BCE</date> (source for date: <bibl >J.H. Vince, <title >Demosthenes I</title> [Cambridge, Mass.; Loeb Classical Library; 1930] 67</bibl>). This speech represents the first time that <name  type='ancientAuthor'>Demosthenes</name> spoke first in a debate in the <xref  n='Assembly' type='xref'>Assembly</xref> (see <bibl  author='Demosthenes' n='Dem. 4.1' work='Dem. 4'>Dem. 4.1</bibl>). The subject of the speech is <name  type='person'>Philip</name> of <placeName  key='Macedon'>Macedon</placeName>, who had been increasingly active in Greek affairs, particularly those of <placeName  key='Thrace'>Thrace</placeName> and <placeName  key='Euboea'>Euboea</placeName>. Macedonian ships had even captured some ships bringing food to <placeName  key='Athens'>Athens</placeName>. Here, <name  type='ancientAuthor'>Demosthenes</name> urges the Athenians not to feel helpless in the face of <name  type='person'>Philip</name>’s strength, but to fight to protect Athenian interests (See also, <bibl  author='Demosthenes' n='Dem. 6' work='Dem. 6'>Dem. 6</bibl>, <bibl  author='Demosthenes' n='Dem. 9' work='Dem. 9'>Dem. 9</bibl>, <bibl  author='Demosthenes' n='Dem. 10' work='Dem. 10'>Dem. 10</bibl>—all speeches urging opposition to <name  type='person'>Philip</name>). </p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

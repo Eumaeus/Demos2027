@@ -1,0 +1,553 @@
+﻿<!DOCTYPE html [
+	<!ENTITY nbsp     "&#160;" >
+	<!ENTITY para     "&#182;" >
+	<!ENTITY middot   "&#183;" >
+	<!ENTITY hellip   "&#8230;" >
+	<!ENTITY larr     "&#8592;" >
+	<!ENTITY uarr     "&#8593;" >
+	<!ENTITY rarr     "&#8594;" >
+	<!ENTITY darr     "&#8595;" >
+	<!ENTITY amp      "&#38;" >
+	<!ENTITY lt       "&#60;" >
+	<!ENTITY gt       "&#62;" >
+	<!ENTITY ndash    "&#8211;" >
+	<!ENTITY mdash    "&#8212;" >
+	<!ENTITY lsquo    "&#8216;" >
+	<!ENTITY rsquo    "&#8217;" >
+	<!ENTITY ldquo    "&#8220;" >
+	<!ENTITY rdquo    "&#8221;" >
+	<!ENTITY dagger   "&#8224;" >
+	<!ENTITY Dagger   "&#8225;" >
+	<!ENTITY aacute  "&#x00E1;" >
+	<!ENTITY Aacute  "&#x00C1;" >
+	<!ENTITY acirc  "&#x00E2;" >
+	<!ENTITY Acirc  "&#x00C2;" >
+	<!ENTITY agrave  "&#x00E0;" >
+	<!ENTITY Agrave  "&#x00C0;" >
+	<!ENTITY aring  "&#x00E5;" >
+	<!ENTITY Aring  "&#x00C5;" >
+	<!ENTITY atilde  "&#x00E3;" >
+	<!ENTITY Atilde  "&#x00C3;" >
+	<!ENTITY auml  "&#x00E4;" >
+	<!ENTITY Auml  "&#x00C4;" >
+	<!ENTITY aelig  "&#x00E6;" >
+	<!ENTITY AElig  "&#x00C6;" >
+	<!ENTITY ccedil  "&#x00E7;" >
+	<!ENTITY Ccedil  "&#x00C7;" >
+	<!ENTITY eth  "&#x00F0;" >
+	<!ENTITY ETH  "&#x00D0;" >
+	<!ENTITY eacute  "&#x00E9;" >
+	<!ENTITY Eacute  "&#x00C9;" >
+	<!ENTITY ecirc  "&#x00EA;" >
+	<!ENTITY Ecirc  "&#x00CA;" >
+	<!ENTITY egrave  "&#x00E8;" >
+	<!ENTITY Egrave  "&#x00C8;" >
+	<!ENTITY euml  "&#x00EB;" >
+	<!ENTITY Euml  "&#x00CB;" >
+	<!ENTITY iacute  "&#x00ED;" >
+	<!ENTITY Iacute  "&#x00CD;" >
+	<!ENTITY icirc  "&#x00EE;" >
+	<!ENTITY Icirc  "&#x00CE;" >
+	<!ENTITY igrave  "&#x00EC;" >
+	<!ENTITY Igrave  "&#x00CC;" >
+	<!ENTITY iuml  "&#x00EF;" >
+	<!ENTITY Iuml  "&#x00CF;" >
+	<!ENTITY ntilde  "&#x00F1;" >
+	<!ENTITY Ntilde  "&#x00D1;" >
+	<!ENTITY oacute  "&#x00F3;" >
+	<!ENTITY Oacute  "&#x00D3;" >
+	<!ENTITY ocirc  "&#x00F4;" >
+	<!ENTITY Ocirc  "&#x00D4;" >
+	<!ENTITY ograve  "&#x00F2;" >
+	<!ENTITY Ograve  "&#x00D2;" >
+	<!ENTITY oslash  "&#x00F8;" >
+	<!ENTITY Oslash  "&#x00D8;" >
+	<!ENTITY otilde  "&#x00F5;" >
+	<!ENTITY Otilde  "&#x00D5;" >
+	<!ENTITY ouml  "&#x00F6;" >
+	<!ENTITY Ouml  "&#x00D6;" >
+	<!ENTITY szlig  "&#x00DF;" >
+	<!ENTITY thorn  "&#x00FE;" >
+	<!ENTITY THORN  "&#x00DE;" >
+	<!ENTITY uacute  "&#x00FA;" >
+	<!ENTITY Uacute  "&#x00DA;" >
+	<!ENTITY ucirc  "&#x00DB;" >
+	<!ENTITY Ucirc  "&#x00FB;" >
+	<!ENTITY ugrave  "&#x00F9;" >
+	<!ENTITY Ugrave  "&#x00D9;" >
+	<!ENTITY uuml  "&#x00FC;" >
+	<!ENTITY Uuml  "&#x00DC;" >
+	<!ENTITY yacute  "&#x00FD;" >
+	<!ENTITY Yacute  "&#x00DD;" >
+	<!ENTITY yuml  "&#x00FF;" >
+	<!ENTITY copy	"&#xA9;" >
+	<!ENTITY there4 "&#8756;" >
+]>
+<html>
+
+<!-- <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/2000/REC-xhtml1-20000126/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"> -->
+
+<head>
+
+	<link rel="stylesheet" type="text/css" href="home.css" title="default" />
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+		<meta name="author" content="Christopher w. Blackwell" />
+		<meta name="description" content="An electronic encyclopedia of classical Athenian democracy, intended to give a wide audience sophisticated access to this particular corner of ancient history." />
+		<meta name="keywords" content="history, ancient history, classical history, greece, athens, athenian democracy, ancient government, democracy, voting, citizenship, assembly, council, areopagus, ephialtes, cimon, scythian archers" />
+		<title>
+			D&#275;mos: Classical Athenian Democracy 
+		</title>
+	</head>
+	<body>
+<!-- This defined the background of the page itself -->
+		<div id="container">
+<!-- a title-image; could include more text, too-->
+			<div id="title">
+				<h1 class="title_text">
+					D&#275;mos: Classical Athenian Democracy 
+				</h1>
+				<h2 class="title_masthead">
+					Christopher W. Blackwell, ed. A publication of 
+					<em>
+						The Stoa: a Consortium for Electronic Publication in the Humanities</em>, Ross Scaife and Anne Mahoney, edd. 
+				</h2>
+			</div>
+			<div id="left_sidebar">
+				<div id="new_addition">
+					<p class="alert">
+						New Resources! 
+					</p>
+					<p id="new_resource_author">
+						Thomas R. Martin 
+					</p>
+					<p id="new_resource_title">
+						<a href="article_aristotle_democracy?page=1">Democracy in Aristotle&#8217;s 
+						<em>
+							Politics 
+						</em></a>
+					</p>
+					<p id="new_resource_links">
+						*
+					</p>
+					<p id="new_resource_title">
+						Libanius&#8217; 
+						<em>
+							Hypotheses 
+						</em>
+						to the Orations of Demosthenes 
+					</p>
+					<p id="new_resource_author">
+						Craig Gibson, translator 
+					</p>
+					<p id="new_resource_links">
+						<a href="article_libanius?page=1">article</a> &#160;&#183;&#160; <a href="libanius.pdf">64 page pdf</a> 
+					</p>
+				</div>
+<!-- end div new_addition -->
+				<div id="special_collection">
+					<p id="special_collection_announcement">
+						Special Collection 
+					</p>
+					<p id="special_collection_description">
+						Lectures from &#8220;Athenian Law in its Democratic Context,&#8221; in 
+						<em>
+							The Center for Hellenic Studies of Harvard University: On-line Discussion Series</em>, edited by Adriaan Lanni. 
+					</p>
+					<div id="special_collection_list">
+						<p class="special_collection_item">
+							An Introduction to the Athenian Democracy&#160;&#183; Christopher Blackwell (Furman) 
+						</p>
+						<p class="special_collection_item_links">
+							&#183; <a href="article_democracy_overview?page=1">article</a> | <a href="democracy_overview.pdf">57 page pdf</a> &#183; 
+						</p>
+						<p class="special_collection_item">
+							An Introduction to the Athenian Legal System&#160;&#183; Victor Bers (Yale) and Adriaan Lanni (Harvard) 
+						</p>
+						<p class="special_collection_item_links">
+							&#183; <a href="article_intro_legal_system?page=1">article</a> | <a href="intro_legal_system.pdf">24 page pdf</a> &#183; 
+						</p>
+						<p class="special_collection_item">
+							Transforming a Dispute into a Case&#160;&#183; Steven Johnstone (U. Arizona) 
+						</p>
+						<p class="special_collection_item_links">
+							&#183; <a href="article_disputes_into_cases?page=1">article</a> | <a href="disputes_into_cases.pdf">17 page pdf</a> &#183; 
+						</p>
+						<p class="special_collection_item">
+							Law and Economy&#160;&#183; Edward Harris (Brooklyn College) 
+						</p>
+						<p class="special_collection_item_links">
+							&#183; <a href="article_law_economy?page=1">article</a> | <a href="law_economy.pdf">34 page pdf</a> &#183; 
+						</p>
+						<p class="special_collection_item">
+							Athenian Homicide Law: Case Studies&#160;&#183; Michael Gagarin (U. Texas at Austin) 
+						</p>
+						<p class="special_collection_item_links">
+							&#183; <a href="article_homicide?page=1">article</a> | <a href="homicide.pdf">21 page pdf</a> &#183; 
+						</p>
+						<p class="special_collection_item">
+							Sycophancy and Attitudes toward Litigation&#160;&#183; Matthew Christ (U. Indiana) 
+						</p>
+						<p class="special_collection_item_links">
+							&#183; <a href="article_sycophancy?page=1">article</a> | <a href="sycophancy.pdf">19 page pdf</a> &#183; 
+						</p>
+						<p class="special_collection_item">
+							Women and Family in Athenian Law&#160;&#183; Konstantinos Kapparis (U. Florida) 
+						</p>
+						<p class="special_collection_item_links">
+							&#183; <a href="article_women_and_family?page=1">article</a> | <a href="women_and_family.pdf">21 page pdf</a> &#183; 
+						</p>
+						<p class="special_collection_item">
+							Punishment in Ancient Athens&#160;&#183; Danielle Allen (U. Chicago) 
+						</p>
+						<p class="special_collection_item_links">
+							&#183; <a href="article_punishment?page=1">article</a> | <a href="punishment.pdf">23 page pdf</a> &#183; 
+						</p>
+						<p class="special_collection_item">
+							Gadfly on Trial: Socrates as Citizen and Social Critic&#160;&#183; Josiah Ober (Princeton) 
+						</p>
+						<p class="special_collection_item_links">
+							&#183; <a href="article_socrates?page=1">article</a> | <a href="socrates.pdf">37 page pdf</a> &#183; 
+						</p>
+						<p class="special_collection_item">
+							Glossary of Athenian Law Terms&#160;&#183; S.C. Todd &#38; Michael de Brauw (U. Texas at Austin) 
+						</p>
+						<p class="special_collection_item_links">
+							&#183; <a href="article_law_glossary?page=1">article</a> &#183; 
+						</p>
+						<p class="special_collection_item">
+							Orator Biographies&#160;&#183; David D. Phillips (UCLA) (with K. Kapparis) 
+						</p>
+						<p class="special_collection_item_links">
+							&#183; <a href="article_orator_biographies?page=1">article</a> &#183; 
+						</p>
+					</div>
+<!-- end div special_collection_list -->
+				</div>
+<!-- end div special_collection -->
+			</div>
+<!-- end div left_sidebar -->
+			<div id="main_column">
+				<div id="contents">
+					<h2 class="contents_subheading">
+						Starting Points 
+					</h2>
+					<div class="contents_section">
+						<p class="contents_item">
+							The Evidence for Athenian Democracy&#160;&#183;&#160;Christopher Blackwell
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_evidence?page=1">article</a> &#183; 
+						</p>
+						<p class="contents_item">
+							Necessary Context: descriptions of the ancient genres, authors, and works that form our textual evidence for Athenian democracy&#160;&#183;&#160;Christopher Blackwell, Christopher Cotten, David Phillips, &#38; Hershal Pleasant. 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="all_context">article</a> &#183; 
+						</p>
+						<p class="contents_item">
+							An Introduction to the Athenian Democracy&#160;&#183;&#160;Christopher Blackwell
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_democracy_overview?page=1">article</a> | <a href="democracy_overview.pdf">57 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							A Brief Early History of Athenian Democracy&#160;&#183;&#160;Christopher Blackwell
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_democracy_development?page=1">article</a> | <a href="democracy_development.pdf">27 page pdf</a> &#183; 
+						</p>
+					</div>
+<!-- end div contents_section -->
+					<h2 class="contents_subheading">
+						Overview, History, &#38; Institutions 
+					</h2>
+					<div class="contents_section">
+						<p class="contents_item">
+							The Assembly of the People&#160;&#183;&#160;Christopher Blackwell
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_assembly?page=1">article</a> | <a href="assembly.pdf">46 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							The Council of 500: the institution&#160;&#183;&#160;Christopher Blackwell 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_council?page=1">article</a> | <a href="council.pdf">95 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							The Council of 500: its history&#160;&#183;&#160;Christopher Blackwell 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_council_history?page=1">article</a> | <a href="council_history.pdf">26 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							The Council of the Areopagus&#160;&#183;&#160;Christopher Blackwell 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_areopagus?page=1">article</a> | <a href="areopagus.pdf">38 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							Legislation under the Athenian Democracy&#160;&#183;&#160;Christopher Blackwell 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_legislation?page=1">article</a> | <a href="legislation.pdf">22 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							Special Investigations under the Athenian Democracy&#160;&#183;&#160;Christopher Blackwell 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_apophasis?page=1">article</a> | <a href="apophasis.pdf">11 page pdf</a> &#183; 
+						</p>
+					</div>
+<!-- end div contents_section -->
+					<h2 class="contents_subheading">
+						Biographies, Images, &#38; Arguments 
+					</h2>
+					<div class="contents_section">
+						<p class="contents_item">
+							Cimon&#160;&#183;&#160;Christopher Blackwell
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_cimon?page=1">article</a> | <a href="cimon.pdf">20 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							Ephialtes&#160;&#183;&#160;Christopher Blackwell 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_ephialtes?page=1">article</a> | <a href="ephialtes.pdf">16 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							Scythian Archers: policing Athens&#160;&#183;&#160;Elizabeth Baughman 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_scythian_archers?page=1">article</a> | <a href="scythian_archers.pdf">6 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							Poetry and the D&#275;mos: State Regulation of a Civic Possession&#160;&#183;&#160;Casey Du&#233; 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_poetry_and_demos?page=1">article</a> | <a href="poetry_and_demos.pdf">14 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							Portraits of historical individuals&#160;&#183;&#160;Amy Smith 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_portraits?page=1">article</a> | <a href="portraits.pdf">28 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							The Eponymous Heroes of Athens&#160;&#183;&#160;Amy Smith 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_eponymous_heroes?page=1">article</a> | <a href="eponymous_heroes.pdf">31 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							Images of personifications of political ideas&#160;&#183;&#160;Amy Smith 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_personifications?page=1">article</a> | <a href="personifications.pdf">78 page pdf</a> &#183; 
+						</p>
+						<p class="contents_item">
+							A Bibliography of Democratic Art&#160;&#183;&#160;Amy Smith 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_art_bibliography?page=1">article</a> | <a href="art_bibliography.pdf">5 page pdf</a> &#183; 
+						</p>
+					</div>
+<!-- end div contents_section -->
+					<h2 class="contents_subheading">
+						Technical Articles about the Site
+					</h2>
+					<div class="contents_section">
+						<p class="contents_item">
+							Access the raw XML directly.
+						</p>
+						<p class="contents_links">
+							&#183; <a href="all_data">article</a> &#183; 
+						</p>
+						<p class="contents_item">
+							Frequently Asked Questions. 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_faq?page=1">article</a> &#183; 
+						</p>
+						<p class="contents_item">
+							&#8220;To Do&#8221; List for D&#275;mos. 
+						</p>
+						<p class="contents_links">
+							&#183; <a href="article_to_do?page=1">article</a> &#183; 
+						</p>
+					</div>
+<!-- end div contents_section -->
+				</div>
+<!-- end div contents -->
+				<div id="welcome">
+					<p>
+						Our goal is to build a digital encyclopedia of classical Athenian democracy that will be useful to a wide audience. We hope to describe the history, institutions, and people of democratic Athens in the 5th and 4th centuries BCE, to publish the efforts of scholars to answer questions about Athenian democracy, and to invite you, our audience, to explore, discover, and judge for yourselves. 
+					</p>
+				</div>
+<!-- end div welcome -->
+			</div>
+<!-- end div main_column -->
+			<!-- <div id="tools">
+				<div id="greek_selection">
+					<p>
+					<form method="get" action="home">
+						Preference for Greek Display: 
+					<select name="greekEncoding">
+						<option value="UnicodeC" selected="True">
+							Unicode (UTF-8) with pre-combined accents 
+						</option>
+						<option value="UnicodeD">
+							Unicode (UTF-8) 
+						</option>
+						<option value="BetaCode">
+							BetaCode 
+						</option>
+						<option value="GreekXLit">
+							Latin Transliteration 
+						</option>
+					</select>
+					<p><input type="submit" value="Change Greek Display" /></p>
+					<p>
+						Sample of Greek:  
+						<span class="greek">
+							<foreign lang="grc">
+								mh=nin a)/eide qea\ *phlhi+a/dew *)axilh=os 
+							</foreign>
+						</span>
+					</p>
+				</form>
+			</p>
+		</div>
+
+	<div id="searching">
+		<p>
+			<form method="post" action="http://www.stoa.org/cgi-bin/htsearch">
+			<input type="hidden" name="config" value=""/>
+			<input type="hidden" name="exclude" value="bard"/>
+			<input type="hidden" name="exclude" value="discus"/>
+			<input type="hidden" name="exclude" value="stats"/>
+			Match: 
+			<select name="method">
+				<option value="and" selected="True">All</option>
+				<option value="or">Any</option>
+				<option value="boolean">Boolean</option>
+			</select>
+			
+			Format: <select name="format">
+			<option value="builtin-long">Long</option>
+			<option value="builtin-short">Short</option>
+			</select>
+			
+			Directories: <select name="restrict">
+			<option value="" selected="True">D&#275;mos</option>
+			<option value="all">All Stoa</option>
+			<option value="hippo">Augustine</option>
+			<option value="diotima">Diotima</option>
+			<option value="retiarius">Retiarius</option>
+			<option value="sol">Suda</option>
+			<option value="guides">Guides</option>
+			</select>			
+
+			
+
+			<p>Search for:
+			<input type="text" size="20" name="words" value=""/>
+			<input type="submit" value="Search"/></p>
+			
+			</form>
+		</p>
+	</div>
+	</div> -->
+<!-- end div tools -->
+	<div id="foot_matter">
+		<div id="contact">
+			<p>
+				Inquiries, reports of problems, and suggestions should be directed to Christopher Blackwell: cwb@stoa.org 
+			</p>
+		</div>
+<!-- end div contact -->
+		<div id="acknowledgements">
+			<p>
+				D&#275;mos is a publication of <a href="http://www.stoa.org">The Stoa: a Consortium for Scholarly Publication in the Humanities</a>, and has greatly benefited from the infrastructure, expertise, and friendship of that institution and everyone involved with it, especially Anne Mahoney and Ross Scaife. D&#275;mos would not exist without <a href="http://www.perseus.tufts.edu">The Perseus Project</a> and its editor-in-chief, Gregory Crane. This project has also profited from an association with <a href="http://chs.harvard.edu">Harvard University&#8217;s Center for Hellenic Studies</a>, under the wise direction of Gregory Nagy. Hugh Cayless, of <a href="http://oasis.unc.edu">OASIS</a> and the <a href="http://www.unc.edu/projects/diglib">UNC Digital Library Project</a>, is responsible for writing the Transcoder that allows this site to display Greek; we are deeply indebted to him. Thomas Martin and Neel Smith of <a href="http://www.holycross.edu">The College of the Holy Cross</a> have been instrumental throughout the lifetime of the project. The earliest work on D&#275;mos was supported by grants from <a href="http://www.furman.edu">Furman University</a> and the <a href="http://www.neh.gov/">National Endowment for the Humanities</a>. 
+			</p>
+		</div>
+<!-- end div acknowledgements -->
+		<div id="footer">
+				<p>The contents of the articles in D&#275;mos are licensed under a
+<a class="external" href="http://creativecommons.org/licenses/by-nc-sa/1.0/">Creative Commons License (Attribution-NonCommercial-ShareAlike-1.0)</a>. This scripts that drive the site are licensed under a
+<a href="http://creativecommons.org/licenses/nc/1.0/">Creative Commons License (NonCommecial-1.0)</a>.
+
+<!-- /Creative Commons License -->
+
+
+<!--
+<rdf:RDF xmlns="http://web.resource.org/cc/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<Work rdf:about="">
+<license rdf:resource="http://creativecommons.org/licenses/by-nc-sa/1.0/" />
+</Work>
+
+<License rdf:about="http://creativecommons.org/licenses/by-nc-sa/1.0/">
+   <requires rdf:resource="http://web.resource.org/cc/Attribution" />
+   <requires rdf:resource="http://web.resource.org/cc/ShareAlike" />
+   <permits rdf:resource="http://web.resource.org/cc/Reproduction" />
+   <permits rdf:resource="http://web.resource.org/cc/Distribution" />
+   <permits rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+   <prohibits rdf:resource="http://web.resource.org/cc/CommercialUse" />
+   <requires rdf:resource="http://web.resource.org/cc/Notice" />
+</License>
+
+</rdf:RDF>
+
+-->
+
+
+
+<!-- /Creative Commons License -->
+
+
+<!--
+<rdf:RDF xmlns="http://web.resource.org/cc/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<Work rdf:about="">
+<license rdf:resource="http://creativecommons.org/licenses/nc/1.0/" />
+</Work>
+
+<License rdf:about="http://creativecommons.org/licenses/nc/1.0/">
+   <permits rdf:resource="http://web.resource.org/cc/Reproduction" />
+   <permits rdf:resource="http://web.resource.org/cc/Distribution" />
+   <permits rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+   <prohibits rdf:resource="http://web.resource.org/cc/CommercialUse" />
+   <requires rdf:resource="http://web.resource.org/cc/Notice" />
+</License>
+
+</rdf:RDF>
+
+-->
+
+		<p>
+				When using this site as a resource, cite it thus: Christopher Blackwell, ed., 
+				<em>
+					D&#275;mos: Classical Athenian Democracy 
+				</em>
+				(A. Mahoney and R. Scaife, edd., 
+				<em>
+					The Stoa: a Consortium for Scholarly Publication in the Humanities</em>), followed by the date on which you accessed the site. (Proper citations for each individual article, including the date of the article&#8217;s latest revision, are given in each article&#8217;s footer.) 
+			</p>
+			
+
+
+			</p>
+		</div>
+<!-- end div acknowledgements -->
+	</div>
+<!-- end div foot_matter -->
+</div>
+<!-- end div container -->
+</body>
+</html>

@@ -1,0 +1,77 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dem. 19</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+<date >November 25, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+<item >Polished Markup</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+
+<head ><bibl  author='Demosthenes' n='Dem. 19' work='Dem. 19'>Dem. 19</bibl></head>
+<p >(<name  type='ancientAuthor'>Demosthenes</name>, <title >On the Embassy</title>, see also <name  n='oratory' type='ancientGenre'>Oratory</name>). This is a speech that <name  type='ancientAuthor'>Demosthenes</name> composed and delivered before a <xref  n='lawcourt' type='xref'>jury</xref>. In <date  value='-346'>346 BCE</date>, <name  type='ancientAuthor'>Aeschines</name> and <name  type='ancientAuthor'>Demosthenes</name> served together on an embassy to <name  type='person'>Philip</name> of <placeName  key='Macedon'>Macedon</placeName>. The subject of the embassy was an alliance between <placeName  key='Athens'>Athens</placeName> and <name  type='person'>Philip</name>, and protection for <placeName  key='Phocis'>Phocis</placeName>, an ally of <placeName  key='Athens'>Athens</placeName> that was at war with <placeName  key='Thebes'>Thebes</placeName>. The embassy was not a success—<placeName  key='Phocis'>Phocis</placeName> was defeated, and <name  type='person'>Philip</name> became stronger. When the embassy returned to <placeName  key='Athens'>Athens</placeName>, <name  type='ancientAuthor'>Demosthenes</name> and <name  type='person'>Timarchus</name> accused <name  type='ancientAuthor'>Aeschines</name> of treason, saying that <name  type='ancientAuthor'>Aeschines</name> had been in a conspiracy with <name  type='person'>Philocrates</name> to betray the interests of <placeName  key='Athens'>Athens</placeName>, in exchange for bribes from <name  type='person'>Philip</name>. <name  type='ancientAuthor'>Aeschines</name> delayed his trial by bringing his own charges against <name  type='person'>Timarchus</name> (see <bibl  author='Aeschines' n='Aeschin. 1' work='Aeschin. 1'>Aeschin. 1</bibl>), but the matter came to trial in <date  value='-343'>343 BCE</date> (Source for dates: <bibl >E. M. Harris, <title >Aeschines and Athenian Politics</title> [Oxford, 1995]</bibl>). In the prosecuting speech, <name  type='ancientAuthor'>Demosthenes</name> claims that <name  type='ancientAuthor'>Aeschines</name> had been one of the loudest opponents of <name  type='person'>Philip</name>, but changed his position abruptly to support the idea of a treaty between <name  type='person'>Philip</name> and <placeName  key='Athens'>Athens</placeName>. <name  type='ancientAuthor'>Demosthenes</name> also argues that <name  type='ancientAuthor'>Aeschines</name> delayed the embassy’s travel to <name  type='person'>Philip</name>, and that upon his return he gave a false report to the <xref  n='Assembly' type='xref'>Assembly</xref>. <name  type='ancientAuthor'>Aeschines</name>, of course, offers a different interpretation of events in this speech, and we know that the jury acquitted him of the charge (see also <bibl  author='Aeschines' n='Aeschin. 1' work='Aeschin. 1'>Aeschin. 1</bibl>, <bibl  author='Aeschines' n='Aeschin. 2' work='Aeschin. 2'>Aeschin. 2</bibl>). </p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+</body>
+</text>
+</TEI.2>

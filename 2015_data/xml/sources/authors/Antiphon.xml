@@ -1,0 +1,85 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+			<titleStmt >
+				<title >Antiphon</title>
+				<author >David D. Phillips</author>
+				<sponsor >
+				<persName >Adriaan Lanni, ed.</persName>
+					<name >Athenian Law in its Democratic Context</name>
+					<orgName >Center for Hellenic Studies On-line Discussion Series</orgName>
+				</sponsor>
+			</titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dē mos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >March 27, 2003</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >initial markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  type='ancientAuthor'>Antiphon</name></head>
+
+<p >This article was originally written for the online discussion series <soCalled >Athenian Law in its Democratic Context,</soCalled> organized by Adriaan Lanni and sponsored by Harvard University’s <xref  n='http://chs.harvard.edu' type='url'>Center for Hellenic Studies</xref>.</p>
+
+<p ><name  type='ancientAuthor'>Antiphon</name> son of <name  type='person'>Sophilus</name> of the deme <name  type='deme'>Rhamnous</name> (ca. <dateRange  from='-480' to='-411'>480-411</dateRange>) is the first of the canonical Attic orators. He was the first Athenian to compose and publish speeches written for delivery by others. <name  type='ancientAuthor'>Antiphon</name> appears not to have taken an active role in Athenian politics until <date  value='-411'>411</date>, when he masterminded the oligarchic revolution resulting in the brief reign of the <xref  n='Four Hundred' type='xref'>Four Hundred</xref>. When the <xref  n='Four Hundred' type='xref'>Four Hundred</xref> were removed from power, <name  type='ancientAuthor'>Antiphon</name> was tried for treason and condemned to death (<bibl  author='Plutarch' n='Plut. Mor. 834a-b' work='Plut. Mor'>[Plut.] <title >Moralia</title> 834a-b</bibl>) despite delivering the best defense speech in a capital case which <name  type='ancientAuthor'>Thucydides</name> had ever heard (<bibl  author='Thucydides' n='Thuc. 8.68' work='Thuc.'>Thuc. 8.68</bibl>; for fragments of the speech see <bibl  primary='NO'>Gagarin fr. 1</bibl>).</p> 
+
+<p ><name  type='ancientAuthor'>Antiphon</name>’s surviving works include three forensic speeches (<bibl  author='Antiphon' n='Antioph. 1' work='Antiph. 1'>1</bibl>, <bibl  author='Antiphon' n='Antiph. 5' work='Antiph. 5'>5</bibl>, <bibl  author='Antiphon' n='Antiph. 6' work='Antiph. 6'>6</bibl>) and three <title >Tetralogies</title> (<bibl  author='Antiphon' n='Antiph. 2' work='Antiph. 2'>2</bibl>, <bibl  author='Antiphon' n='Antiph. 3' work='Antiph. 3'>3</bibl>, <bibl  author='Antiphon' n='Antiph. 4' work='Antiph. 4'>4</bibl>), all dealing with <xref  n='homicide' type='xref'>homicide</xref>. The <title >Tetralogies</title>, perhaps composed as early as the <dateRange  from='-449' to='-440'>440s</dateRange>, are sets of model speeches in hypothetical <xref  n='homicide' type='xref'>homicide</xref> cases; each consists of two speeches for the prosecution and two for the defense. <name  type='ancientAuthor'>Antiphon</name>’s forensic speeches, written for litigants in actual Athenian homicide trials, can be dated to the decade preceding his death. Although the aforementioned works all concern <xref  n='homicide' type='xref'>homicide</xref>, the surviving fragments of <name  type='ancientAuthor'>Antiphon</name> deal with a number of issues, from the tribute of Athenian allies (<bibl  n='Antophon fr. A1-2 Maidment'>fr. A1-2 Maidment</bibl>) to a lawsuit regarding peacocks (<bibl  n='Antiphon fr. B12 Maidment'>fr. B12 Maidment</bibl>). In addition, <soCalled ><name  type='ancientAuthor'>Antiphon</name> the sophist,</soCalled> the author of the works <title >On Truth</title> and <title >On Concord</title>, is probably to be identified with <name  type='ancientAuthor'>Antiphon</name> the orator. (See also <name  type='ancientGenre'>Oratory</name>.)</p> 
+
+
+<byline >David D. Phillips</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

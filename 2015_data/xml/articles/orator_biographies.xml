@@ -1,0 +1,205 @@
+<TEI.2 >
+	<teiHeader >
+		<fileDesc >
+			<titleStmt >
+				<title >Orator Biographies</title>
+				<author >David D. Phillips, with K. Kapparis</author>
+				<sponsor >
+				<persName >Adriaan Lanni, ed.</persName>
+					<name >Athenian Law in its Democratic Context</name>
+					<orgName >Center for Hellenic Studies On-line Discussion Series</orgName>
+				</sponsor>
+			</titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dē mos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+
+<encodingDesc >
+ <refsDecl >
+		<p />
+ </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >March 27, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >Initial xml markup for Demos</resp>
+		</respStmt>
+		<item >Initial XML markup</item>
+	</change>
+</revisionDesc>
+</teiHeader>
+
+<text  lang='en'>
+<body >
+
+<div0  id='summary' n='summary' type='summary'>
+<head >Introduction</head>
+
+<p >This article was originally written for the online discussion series <soCalled >Athenian Law in its Democratic Context,</soCalled> organized by Adriaan Lanni and sponsored by Harvard University’s <xref  n='http://chs.harvard.edu' type='url'>Center for Hellenic Studies</xref>.</p>
+
+</div0>
+
+ 
+
+<div0  id='antiphon' n='antiphon' type='section'>
+<head >Antiphon</head>
+
+<p ><name  type='ancientAuthor'>Antiphon</name> son of <name  type='person'>Sophilus</name> of the deme <name  type='deme'>Rhamnous</name> (ca. <dateRange  from='-480' to='-411'>480-411</dateRange>) is the first of the canonical Attic orators. He was the first Athenian to compose and publish speeches written for delivery by others. <name  type='ancientAuthor'>Antiphon</name> appears not to have taken an active role in Athenian politics until <date  value='-411'>411</date>, when he masterminded the oligarchic revolution resulting in the brief reign of the <xref  n='Four Hundred' type='xref'>Four Hundred</xref>. When the <xref  n='Four Hundred' type='xref'>Four Hundred</xref> were removed from power, <name  type='ancientAuthor'>Antiphon</name> was tried for treason and condemned to death (<bibl  author='Plutarch' n='Plut. Mor. 834a-b' work='Plut. Mor'>[Plut.] <title >Moralia</title> 834a-b</bibl>) despite delivering the best defense speech in a capital case which <name  type='ancientAuthor'>Thucydides</name> had ever heard (<bibl  author='Thucydides' n='Thuc. 8.68' work='Thuc.'>Thuc. 8.68</bibl>; for fragments of the speech see <bibl  primary='NO'>Gagarin fr. 1</bibl>).</p> 
+
+<p ><name  type='ancientAuthor'>Antiphon</name>’s surviving works include three forensic speeches (<bibl  author='Antiphon' n='Antioph. 1' work='Antiph. 1'>1</bibl>, <bibl  author='Antiphon' n='Antiph. 5' work='Antiph. 5'>5</bibl>, <bibl  author='Antiphon' n='Antiph. 6' work='Antiph. 6'>6</bibl>) and three <title >Tetralogies</title> (<bibl  author='Antiphon' n='Antiph. 2' work='Antiph. 2'>2</bibl>, <bibl  author='Antiphon' n='Antiph. 3' work='Antiph. 3'>3</bibl>, <bibl  author='Antiphon' n='Antiph. 4' work='Antiph. 4'>4</bibl>), all dealing with <xref  n='homicide' type='xref'>homicide</xref>. The <title >Tetralogies</title>, perhaps composed as early as the <dateRange  from='-449' to='-440'>440s</dateRange>, are sets of model speeches in hypothetical <xref  n='homicide' type='xref'>homicide</xref> cases; each consists of two speeches for the prosecution and two for the defense. <name  type='ancientAuthor'>Antiphon</name>’s forensic speeches, written for litigants in actual Athenian homicide trials, can be dated to the decade preceding his death. Although the aforementioned works all concern <xref  n='homicide' type='xref'>homicide</xref>, the surviving fragments of <name  type='ancientAuthor'>Antiphon</name> deal with a number of issues, from the tribute of Athenian allies (<bibl  n='Antophon fr. A1-2 Maidment'>fr. A1-2 Maidment</bibl>) to a lawsuit regarding peacocks (<bibl  n='Antiphon fr. B12 Maidment'>fr. B12 Maidment</bibl>). In addition, <soCalled ><name  type='ancientAuthor'>Antiphon</name> the sophist,</soCalled> the author of the works <title >On Truth</title> and <title >On Concord</title>, is probably to be identified with <name  type='ancientAuthor'>Antiphon</name> the orator. (See also <name  type='ancientGenre'>Oratory</name>.)</p> 
+
+</div0>
+
+ 
+
+<div0  id='andocides' n='andocides' type='section'>
+<head >Andocides</head>
+
+<p ><name  type='ancientAuthor'>Andocides</name> son of <name  type='person'>Leogoras</name> (ca. <dateRange  from='-440' to='-390'>440-post 391</dateRange>) came from a wealthy Athenian family and belonged to a <term ><xref  n='hetaireia' type='xref'>hetaireia</xref></term>, an oligarchic political club. <name  type='ancientAuthor'>Andocides</name> and his <term ><xref  n='hetaireia' type='xref'>hetaireia</xref></term> attained notoriety as a result of the <xref  n='Hermocopidae' type='xref'>Hermocopid</xref> conspiracy of <date  value='-415'>415</date>. One morning soon before the scheduled departure of the Sicilian expedition, the Athenians awoke to discover that the majority of the herms (ithyphallic stone pillars topped with the head of <name  type='god'>Hermes</name>, god of travelers) in <placeName  key='Athens'>Athens</placeName> had suffered mutilation. This, together with a report of the profanation of the Eleusinian Mysteries, threw <placeName  key='Athens'>Athens</placeName> into an uproar. Among those accused in connection with the two scandals were <name  type='ancientAuthor'>Andocides</name> and some of his relatives, including his father, who were thrown into prison to await condemnation. In return for a grant of immunity, <name  type='ancientAuthor'>Andocides</name> confessed that his <term ><xref  n='hetaireia' type='xref'>hetaireia</xref></term> had been responsible for the vandalism. Thus <name  type='ancientAuthor'>Andocides</name> and his relatives were spared, but a number of his friends were executed.</p>
+
+<p ><name  type='ancientAuthor'>Andocides</name>’ subsequent unpopularity led to the passage of the <soCalled ><term >Isotimides</term> decree,</soCalled> which barred anyone who had confessed to an act of impiety from entering the temples and <name  n='agora' type='site'>agora</name> of <placeName  key='Athens'>Athens</placeName>. As a result, <name  type='ancientAuthor'>Andocides</name> went into exile. He twice attempted to return to <placeName  key='Athens'>Athens</placeName> without success: once in <date  value='-411'>411</date>, during the regime of the <xref  n='Four Hundred' type='xref'>Four Hundred</xref>, and again after the restoration of the democracy. In support of his second attempt he delivered the speech <bibl  author='Andocides' n='Andoc. 2' work='Andoc. 2'><soCalled >On his Return</soCalled> (2)</bibl>. The <xref  n='Thirty Tyrants' type='xref'>Amnesty</xref> of <date  value='-403'>403</date> finally allowed <name  type='ancientAuthor'>Andocides</name> to return home; but in <date  value='-400'>400</date> he was put on trial for violating the <term >Isotimides</term> decree. He won an acquittal with his defense speech, <bibl  author='Andocides' n='Andoc. 1' work='Andoc. 1'><soCalled >On the Mysteries</soCalled> (1)</bibl>, which is one of our most valuable sources of information regarding the scandals of <date  value='-415'>415</date>.</p>
+
+<p >In <dateRange  from='-392' to='-391'>392/1</dateRange> <name  type='ancientAuthor'>Andocides</name> went to <placeName  key='Sparta'>Sparta</placeName> as a member of an Athenian embassy to discuss peace. Upon the return of the ambassadors, he delivered the speech <bibl  author='Andocides' n='Andoc. 3' work='Andoc. 3'><soCalled >On the Peace with the Spartans</soCalled> (3)</bibl> in support of <placeName  key='Sparta'>Sparta</placeName>’s offer. The Athenians rejected the offer; the ambassadors, facing accusations of corruption, fled the city. No subsequent details of <name  type='ancientAuthor'>Andocides</name>’ life are known. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+</div0>
+
+ 
+
+<div0  id='lysias' n='lysias' type='section'>
+<head >Lysias</head>
+
+<p ><name  type='ancientAuthor'>Lysias</name> son of <name  type='person'>Cephalus</name> (<dateRange  from='-459' to='-380'>459/8-post 380</dateRange>) was a <xref  n='metic' type='xref'>metic</xref> (a resident alien) whose father moved to <placeName  key='Athens'>Athens</placeName> from <placeName  key='Syracuse'>Syracuse</placeName> at the invitation of <name  type='person'>Pericles</name>. As a teenager he moved to <placeName  key='Thurii'>Thurii</placeName>, where he studied rhetoric; he was banished after the Sicilian expedition ended in disaster and returned to <placeName  key='Athens'>Athens</placeName>, where he and his brother <name  type='person'>Polemarchus</name> prospered as owners of a shield-making business.</p>
+
+<p >When the <xref  n='Thirty Tyrants' type='xref'>Thirty Tyrants</xref> came to power in <dateRange  from='-404' to='-403'>404/3</dateRange>, they seized the brothers’ assets and put <name  type='person'>Polemarchus</name> to death; <name  type='ancientAuthor'>Lysias</name> barely escaped to <placeName  key='Megara'>Megara</placeName>. Upon the restoration of the democracy in <date  value='-403'>403</date>, <name  type='ancientAuthor'>Lysias</name> was awarded Athenian <xref  n='citizenship' type='xref'>citizenship</xref> by a decree of <name  type='person'>Thrasybulus</name> rewarding <xref  n='metics' type='xref'>metics</xref> who had aided the return of the exiled democrats; but the decree was soon repealed, and <name  type='ancientAuthor'>Lysias</name> returned to metic status. Also in <date  value='-403'>403</date> <name  type='ancientAuthor'>Lysias</name> prosecuted the former tyrant <name  type='person'>Eratosthenes</name> for the killing of <name  type='person'>Polemarchus</name>. The verdict in the trial is unknown; but the speech <name  type='ancientAuthor'>Lysias</name> delivered, <bibl  author='Lysias' n='Lys. 12' work='Lys. 12'><soCalled >Against Eratosthenes</soCalled> (12)</bibl>, is one of the most important sources we have for the reign of the <xref  n='Thirty Tyrants' type='xref'>Thirty</xref>, as is <bibl  author='Lysias' n='Lys. 13' work='Lys. 13'><soCalled >Against Agoratus</soCalled> (13)</bibl>, written by <name  type='ancientAuthor'>Lysias</name> for another litigant.</p>
+
+<p >From <date  value='-403'>403</date> to his death <name  type='ancientAuthor'>Lysias</name> worked as a professional speechwriter. Of the hundreds of speeches ascribed to <name  type='ancientAuthor'>Lysias</name> in antiquity, 35 survive today; in addition we have a number of fragments. <name  type='ancientAuthor'>Lysias</name> composed speeches dealing with a wide variety of issues, ranging from <xref  n='homicide' type='xref'>homicide</xref> (<bibl  author='Lysias' n='Lys. 1' work='Lys. 1'>1</bibl>, <bibl  author='Lysias' n='Lys. 12' work='Lys. 12'>12</bibl>, <bibl  author='Lysias' n='Lys. 13' work='Lys. 13'>13</bibl>) to intentional wounding (<bibl  author='Lysias' n='Lys. 13' work='Lys. 13'>3</bibl>, <bibl  author='Lysias' n='Lys. 14' work='Lys. 14'>4</bibl>), slander (<bibl  author='Lysias' n='Lys. 10' work='Lys. 10'>10</bibl>), <term ><xref  n='law_glossary@dokimasia' type='xref'>dokimasiai</xref></term> (<bibl  author='Lysias' n='Lys. 26' work='Lys. 26'>26</bibl>, <bibl  author='Lysias' n='Lys. 31' work='Lys. 31'>31</bibl>), and a disability pension (<bibl  author='Lysias' n='Lys. 24' work='Lys. 24'>24</bibl>). <name  type='ancientAuthor'>Lysias</name>’ prose was widely admired in antiquity for its <term >charis</term> (grace, pleasantness) and <term >ethopoiia</term> (portrayal of the speaker’s character). (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+</div0>
+
+ 
+
+<div0  id='isocrates' n='isocrates' type='section'>
+<head >Isocrates</head>
+
+<p ><name  type='ancientAuthor'>Isocrates</name> son of <name  type='person'>Theodorus</name> (<dateRange  from='-436' to='-388'>436-338</dateRange>) came from a prosperous Athenian family and studied <name  type='ancientGenre'>philosophy</name> as well as <name  type='ancientGenre'>rhetoric</name> in his youth. For roughly a decade after the Peloponnesian War, which greatly reduced his family’s assets, <name  type='ancientAuthor'>Isocrates</name> worked as a speechwriter; six of his forensic speeches (<bibl  author='Isocrates' n='Isoc. 16' work='Isoc. 16'>16</bibl>-<bibl  author='Isocrates' n='Isoc. 21' work='Isoc. 21'>21</bibl>) survive. Around <date  value='-390'>390</date>, however, he gave up speechwriting (a profession he would later vilify) and turned to teaching. <name  type='ancientAuthor'>Isocrates</name>’ educational program professed to combine the art of <name  type='ancientGenre'>rhetoric</name> with the pursuit of morality; he thus distinguished himself both from pure theoreticians and from those concerned only with persuasion regardless of truth. His students included the historians <name  type='ancientAuthor'>Theopompus</name> of <placeName  key='Chios'>Chios</placeName> and <name  type='ancientAuthor'>Ephorus</name> of <placeName  key='Cyme'>Cyme</placeName>, the orators <name  type='ancientAuthor'>Isaeus</name>, <name  type='ancientAuthor'>Hypereides</name>, and <name  type='ancientAuthor'>Lycurgus</name>, and the general <name  type='person'>Timotheus</name>.</p>
+
+<p ><name  type='ancientAuthor'>Isocrates</name> did not participate in Athenian politics in person; he attempted to influence policy by publishing written pamphlets and letters rather than by delivering speeches in the <xref  n='Assembly' type='xref'>Assembly</xref>. Although he was careful to employ the rhetoric of democracy, <name  type='ancientAuthor'>Isocrates</name> displayed marked oligarchic tendencies; for example, in the <bibl  author='Isocrates' n='Isoc. 7' work='Isoc. 7'><soCalled >Areopagiticus</soCalled> (7)</bibl>. He also made his voice heard regarding foreign policy: he was a strident advocate of panhellenism, and his foremost goal was a united Greek invasion of <placeName  key='Persia'>Persia</placeName>. In the <bibl  author='Isocrates' n='Isoc. 4' work='Isoc. 4'><soCalled >Panegyricus</soCalled> (4)</bibl>, published in <date  value='-380'>380</date> after at least ten years of composition, <name  type='ancientAuthor'>Isocrates</name> proposed an expedition under the joint command of <placeName  key='Athens'>Athens</placeName> and <placeName  key='Sparta'>Sparta</placeName>. But the subsequent rise of <name  type='person'>Philip II</name> of <placeName  key='Macedon'>Macedon</placeName> provided <name  type='ancientAuthor'>Isocrates</name> with a new choice of hegemon, and he appealed repeatedly to <name  type='person'>Philip</name> (in the <bibl  author='Isocrates' n='Isoc. 5' work='Isoc. 5'><soCalled >Philippus</soCalled> (5)</bibl> of <date  value='-346'>346</date> and in <bibl  author='Isocrates' n='Isoc. L. 2' work='Isoc. L. 2'>Epistles 2</bibl> and <bibl  author='Isocrates' n='Isoc. L. 3' work='Isoc. L. 3'>3</bibl>) to lead the Greeks against <placeName  key='Persia'>Persia</placeName>. Disappointed by the results of the battle of <placeName  key='Chaeroneia'>Chaeroneia</placeName> in <date  value='-338'>338</date>, <name  type='ancientAuthor'>Isocrates</name> starved himself to death, and thus did not live to see his proposal put into effect by <name  type='person'>Philip</name>’s son and successor, <name  type='person'>Alexander the Great</name>. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+</div0>
+
+ 
+
+<div0  id='isaeus' n='isaeus' type='section'>
+<head >Isaeus</head>
+
+<p ><name  type='ancientAuthor'>Isaeus</name> son of <name  type='person'>Diagoras</name> (ca. <dateRange  from='-420' to='-343'>420-post 344/3</dateRange>) is one of the least well-known Attic orators. The ancients themselves could not agree on whether he was Athenian or <placeName  key='Chalcidice'>Chalcidian</placeName> by birth. A student of <name  type='ancientAuthor'>Isocrates</name>, he worked as a speechwriter and also taught the art of <name  type='ancientGenre'>rhetoric</name>; his most famous student was <name  type='ancientAuthor'>Demosthenes</name>. <name  type='ancientAuthor'>Isaeus</name>’ specialty was inheritance law, a difficult and fruitful area of litigation even by Athenian standards (<bibl  author='Aristotle' n='Aristot. Ath. Pol. 9.2' work='Aristot. Ath. Pol.'>[Arist.] <title >Ath. Pol.</title> 9.2</bibl>). The eleven speeches of <name  type='ancientAuthor'>Isaeus</name> which survive entire (<bibl  author='Isaeus' n='Isaeus 1' work='Isaeus 1'>1</bibl>-<bibl  author='Isaeus' n='Isaeus 11' work='Isaeus 11'>11</bibl>) are all concerned, directly or indirectly, with inheritance disputes; the speech <bibl  author='Isaeus' n='Isaeus 12' work='Isaeus 12'><soCalled >For Euphiletus</soCalled> (12)</bibl> deals with the restoration of <xref  n='citizenship' type='xref'>citizenship</xref>. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+</div0>
+
+ 
+
+<div0  id='demosthenes' n='demosthenes' type='section'>
+<head >Demosthenes</head>
+
+<p ><xref  n='http://www.perseus.tufts.edu/cgi-bin/image?lookup=1997.99.0388' type='url'><figure  n='1997.99.0388.jpeg' rend='left'/></xref><name  type='ancientAuthor'>Demosthenes</name> son of <name  type='person'>Demosthenes</name> of the deme <name  type='deme'>Paeania</name> (<dateRange  from='-384' to='-322'>384-322</dateRange>) is generally regarded as the greatest of the Attic orators. At the age of seven he lost his father and was entrusted, along with his inheritance, to guardians. When he turned eighteen, however, he discovered that most of the money was gone; and so, after studying under <name  type='ancientAuthor'>Isaeus</name>, <name  type='ancientAuthor'>Demosthenes</name> took his guardians to court in <date  value='-364'>364</date>. He delivered his first speeches (<bibl  author='Demosthenes' n='Dem. 27' work='Dem. 27'>27</bibl>-<bibl  author='Demosthenes' n='Dem. 31' work='Dem. 31'>31</bibl>) in these cases, and their success launched his career as a speechwriter.</p>
+
+<p ><name  type='ancientAuthor'>Demosthenes</name>’ long and illustrious political career began in <date  value='-355'>355</date>, when he composed speeches for the trials of <name  type='person'>Androtion</name> (<bibl  author='Demosthenes' n='Dem. 22' work='Dem. 22'>22</bibl>) and <name  type='person'>Leptines</name> (<bibl  author='Demosthenes' n='Dem. 20' work='Dem. 20'>20</bibl>). In the latter half of the <dateRange  from='-355' to='-350'>350s</dateRange> he continued to write forensic speeches for high-profile cases (<bibl  author='Demosthenes' n='Dem. 24' work='Dem. 24'>24 <soCalled >Against Timocrates</soCalled></bibl>, <date  value='-353'>353</date>; <bibl  author='Demosthenes' n='Dem. 23' work='Dem. 23'>23 <soCalled >Against Aristocrates</soCalled></bibl>, <date  value='-352'>352</date>), and also delivered his first speeches before the Athenian <xref  n='Assembly' type='xref'>Assembly</xref>, including <bibl  author='Demosthenes' n='Dem. 14' work='Dem. 14'><soCalled >On the Symmories</soCalled> (14)</bibl> in <date  value='-354'>354</date>, <bibl  author='Demosthenes' n='Dem. 13' work='Dem. 13'><soCalled >For the Megalopolitans</soCalled> (13)</bibl> in <date  value='-353'>353</date>, and <bibl  author='Demosthenes' n='Dem. 15' work='Dem. 15'><soCalled >On the Liberty of the Rhodians</soCalled> (15)</bibl> in <date  value='-351'>351</date>.</p>
+
+<p ><name  type='ancientAuthor'>Demosthenes</name> rose to prominence as the foremost Athenian opponent of <name  type='person'>Philip II</name>. In <date  value='-351'>351</date> he delivered his <bibl  author='Demosthenes' n='Dem. 4' work='Dem. 4'><soCalled >First Philippic</soCalled> (4)</bibl>, in which he called for a more aggressive stance toward the rising threat of <placeName  key='Macedon'>Macedon</placeName>. In the three <soCalled >Olynthiacs</soCalled> (<bibl  author='Demosthenes' n='Dem. 1' work='Dem. 1'>1</bibl>-<bibl  author='Demosthenes' n='Dem. 3' work='Dem. 3'>3</bibl>) of <date  value='-348'>348</date> he urged his countrymen to send aid to <placeName  key='Olynthus'>Olynthus</placeName>, which was under Macedonian attack; but the auxiliary expeditions sent by <placeName  key='Athens'>Athens</placeName> could not prevent <name  type='person'>Philip</name>’s capture of the city. In <date  value='-346'>346</date> <name  type='ancientAuthor'>Demosthenes</name> took part in the embassies to <name  type='person'>Philip</name> regarding the <soCalled >Peace of <name  type='person'>Philocrates</name>;</soCalled> on his return from the second embassy he accused several fellow ambassadors, including <name  type='ancientAuthor'>Aeschines</name>, of taking bribes from <name  type='person'>Philip</name>, and he attacked <name  type='person'>Philip</name> for negotiating in bad faith. Despite his dissatisfaction, later in the year he delivered the speech <bibl  author='Demosthenes' n='Dem. 5' work='Dem. 5'><soCalled >On the Peace</soCalled> (5)</bibl>, counseling the Athenians to abide by its terms.</p>
+
+<p >For the remainder of the decade <name  type='ancientAuthor'>Demosthenes</name> continued to agitate against <name  type='person'>Philip</name> at home and abroad, delivering the <bibl  author='Demosthenes' n='Dem. 6' work='Dem. 6'><soCalled >Second Philippic</soCalled> (6)</bibl> in <date  value='-344'>344</date> and <bibl  author='Demosthenes' n='Dem. 8' work='Dem. 8'><soCalled >On the Chersonese</soCalled> (8)</bibl> and the <bibl  author='Demosthenes' n='Dem. 9' work='Dem. 9'><soCalled >Third Philippic</soCalled> (9)</bibl> in <date  value='-341'>341</date>. In <date  value='-343'>343</date> <name  type='ancientAuthor'>Demosthenes</name> brought <name  type='ancientAuthor'>Aeschines</name> to trial and gave the oration <bibl  author='Demosthenes' n='Dem. 19' work='Dem. 19'><soCalled >On the False Embassy</soCalled> (19)</bibl>; <name  type='ancientAuthor'>Aeschines</name> escaped a death sentence by a mere thirty votes. <name  type='ancientAuthor'>Demosthenes</name>’ policy of resistance to <name  type='person'>Philip</name> triumphed, but the resistance itself failed at the battle of <placeName  key='Chaeroneia'>Chaeroneia</placeName> in <date  value='-338'>338</date>. Nonetheless, <name  type='ancientAuthor'>Demosthenes</name> remained influential at <placeName  key='Athens'>Athens</placeName>. In <date  value='-336'>336</date> <name  type='person'>Ctesiphon</name> proposed that <name  type='ancientAuthor'>Demosthenes</name> be awarded a gold crown for his public services; <name  type='ancientAuthor'>Aeschines</name> brought an indictment against <name  type='person'>Ctesiphon</name> for making an <xref  n='law_glossary@paranomon' type='xref'>illegal proposal</xref>, but the case did not go to trial until <date  value='-330'>330</date>. At <name  type='person'>Ctesiphon</name>’s trial <name  type='ancientAuthor'>Demosthenes</name> delivered his most famous oration, <bibl  author='Demosthenes' n='Dem. 18' work='Dem. 18'><soCalled >On the Crown</soCalled> (18)</bibl>, and <name  type='ancientAuthor'>Aeschines</name> was soundly defeated.</p>
+
+<p ><name  type='person'>Philip</name>’s assassination in <date  value='-336'>336</date> led to an abortive attempt at revolt in which <name  type='ancientAuthor'>Demosthenes</name> played a prominent role. For a while afterwards the Athenians acclimated themselves to Macedonian hegemony. In <dateRange  from='-343' to='-343'>324-323</dateRange>, however, <name  type='ancientAuthor'>Demosthenes</name> was implicated in a scandal involving <name  type='person'>Harpalus</name>, the fugitive treasurer of <name  type='person'>Alexander the Great</name>. Accused of appropriating twenty talents of the funds <name  type='person'>Harpalus</name> had brought to <placeName  key='Athens'>Athens</placeName>, <name  type='ancientAuthor'>Demosthenes</name> was convicted, fined, and imprisoned for failure to pay, but escaped and went into exile. Upon <name  type='person'>Alexander</name>’s death in <date  value='-323'>323</date> he returned to <placeName  key='Athens'>Athens</placeName> and again advised resistance to <placeName  key='Macedon'>Macedon</placeName>. After <name  type='person'>Antipater</name>’s defeat of the Greek rebels in the <soCalled ><placeName  key='Lamia'>Lamian</placeName> War,</soCalled> <name  type='ancientAuthor'>Demosthenes</name>, facing a death sentence, committed suicide by poison. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+</div0>
+
+ 
+
+<div0  id='aeschines' n='aeschines' type='section'>
+<head >Aeschines</head>
+
+<p ><xref  n='http://www.perseus.tufts.edu/cgi-bin/image?lookup=1997.99.0389' type='url'><figure  n='1997.99.0389.jpeg' rend='left'/></xref><name  type='ancientAuthor'>Aeschines</name> son of <name  type='person'>Atrometus</name> of the deme <name  type='deme'>Cothocidae</name> (<dateRange  from='-390' to='-322'>390-ca. 322</dateRange>) was an actor before becoming a politician, for which he is repeatedly lampooned by <name  type='ancientAuthor'>Demosthenes</name>. He served on the Athenian embassies to <name  type='person'>Philip</name> regarding the <soCalled >Peace of <name  type='person'>Philocrates</name>;</soCalled> in the period which followed his support for the peace brought him into constant conflict with <name  type='ancientAuthor'>Demosthenes</name>. Upon his return from the second embassy in <date  value='-346'>346</date> he was accused of taking Macedonian bribes by <name  type='ancientAuthor'>Demosthenes</name> and his associate <name  type='person'>Timarchus</name>. He counterattacked by prosecuting <name  type='person'>Timarchus</name> for speaking in the <xref  n='Assembly' type='xref'>Assembly</xref> after having prostituted himself, and won his case with the oration <bibl  author='Aeschines' n='Aeschin. 1' work='Aeschin. 1'><soCalled >Against Timarchus</soCalled> (1)</bibl>. When <name  type='ancientAuthor'>Demosthenes</name> revived the allegations of bribery in <date  value='-343'>343</date>, <name  type='ancientAuthor'>Aeschines</name> defended himself with the speech <bibl  author='Aeschines' n='Aeschin. 2' work='Aeschin. 2'><soCalled >On the False Embassy</soCalled> (2)</bibl>. He barely escaped conviction, and his influence was clearly on the wane.</p>
+
+<p >In spring <date  value='-339'>339</date>, as an Athenian representative at the meeting of the <xref  n='Amphictyonic League' type='xref'>Amphictyonic League</xref>, <name  type='ancientAuthor'>Aeschines</name> successfully deflected the wrath of the League from <placeName  key='Athens'>Athens</placeName> onto <placeName  key='Amphissa'>Amphissa</placeName>. However, the Fourth Sacred War against <placeName  key='Amphissa'>Amphissa</placeName> bore bitter fruit for the Athenians as well, as it brought <name  type='person'>Philip</name> into central Greece and eventually led to the battle of <placeName  key='Chaeroneia'>Chaeroneia</placeName>. In <date  value='-336'>336</date> <name  type='ancientAuthor'>Aeschines</name> indicted <name  type='person'>Ctesiphon</name> for proposing the grant of a gold crown to <name  type='ancientAuthor'>Demosthenes</name>. When the case came to trial six years later, <name  type='ancientAuthor'>Aeschines</name> delivered his oration <bibl  author='Aeschines' n='Aeschin. 3' work='Aeschin. 3'><soCalled >Against Ctesiphon</soCalled> (3)</bibl>. Despite the legal merits of his case, he received less than twenty percent of the jury’s votes, and he left <placeName  key='Athens'>Athens</placeName> to teach <name  type='ancientGenre'>rhetoric</name> on <placeName  key='Rhodes'>Rhodes</placeName>. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+</div0>
+
+ 
+
+<div0  id='hyperides' n='hyperides' type='section'>
+<head >Hypereides</head>
+
+<p ><name  type='ancientAuthor'>Hypereides</name> son of <name  type='person'>Glaucippus</name> of the deme <name  type='deme'>Collytus</name> (<dateRange  from='-390' to='-322'>390/89-322</dateRange>) was a wealthy Athenian with a reputation as a trencherman and patron of high-class prostitutes. He was already influential in Athenian politics when he joined forces with <name  type='ancientAuthor'>Demosthenes</name> to resist <name  type='person'>Philip</name> of <placeName  key='Macedon'>Macedon</placeName>. In <date  value='-343'>343</date> <name  type='ancientAuthor'>Hypereides</name> impeached <name  type='person'>Philocrates</name>, author of the peace of <date  value='-346'>346</date>, and secured a conviction. In <date  value='-341'>341</date> he went as ambassador to <placeName  key='Rhodes'>Rhodes</placeName>, and possibly to <placeName  key='Chios'>Chios</placeName>, to drum up support against <name  type='person'>Philip</name>; and in <date  value='-340'>340</date> and <date  value='-339'>339</date> he was active in Athenian naval operations.</p>
+
+<p ><name  type='ancientAuthor'>Hypereides</name> continued his hard-line anti-Macedonian stance after the loss at <placeName  key='Chaeroneia'>Chaeroneia</placeName>: his speech <bibl  author='Hyperides' n='Hyp. 2' work='Hyp. 2'><soCalled >Against Philippides</soCalled> (2)</bibl>, for example, attacks an illegal proposal made by <name  type='person'>Philippides</name> awarding honors to Macedonians. He also found himself repeatedly at odds with <name  type='ancientAuthor'>Lycurgus</name>, who brought numerous impeachments against Athenian citizens. Two of <name  type='ancientAuthor'>Hypereides</name>’ surviving speeches (<bibl  author='Hyperides' n='Hyp. 1' work='Hyp. 1'>1 <soCalled >For Lycophron</soCalled></bibl> and <bibl  author='Hyperides' n='Hyp. 4' work='Hyp. 4'>4 <soCalled >For Euxenippus</soCalled></bibl>) were delivered for the defense in impeachments; in both cases <name  type='ancientAuthor'>Lycurgus</name> was involved in the prosecution.</p>
+
+<p ><name  type='ancientAuthor'>Hypereides</name> was appointed one of the special prosecutors in the <name  type='person'>Harpalus</name> affair; fragments of his speech <bibl  author='Hyperides' n='Hyp. 5' work='Hyp. 5'><soCalled >Against Demosthenes</soCalled> (5)</bibl>, which helped convict his former associate, survive. After the death of <name  type='person'>Alexander the Great</name> in <date  value='-323'>323</date>, <name  type='ancientAuthor'>Hypereides</name> led the war party in <placeName  key='Athens'>Athens</placeName> and traveled abroad to win allies; accordingly, in <date  value='-322'>322</date>, he was chosen to deliver the funeral oration (<bibl  author='Hyperides' n='Hyp. 6' work='Hyp. 6'>6</bibl>) in honor of the Athenian dead in the <placeName  key='Lamia'>Lamian War.</placeName> Later that year, after the rebels were defeated, <name  type='ancientAuthor'>Hypereides</name> was hunted down by order of <name  type='person'>Antipater</name> and executed. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+</div0>
+
+ 
+
+<div0  id='lycurgus' n='lycurgus' type='section'>
+<head >Lycurgus</head>
+
+<p ><name  type='ancientAuthor'>Lycurgus</name> son of <name  type='person'>Lycophron</name> of the deme <name  type='deme'>Boutadae</name> (ca. <dateRange  from='-390' to='-324'>390-324</dateRange>) belonged to one of <placeName  key='Athens'>Athens</placeName>’ most distinguished families, the <xref  n='Eteoboutadae' type='xref'>Eteoboutads</xref>. Rising to prominence after the battle of <placeName  key='Chaeroneia'>Chaeroneia</placeName>, <name  type='ancientAuthor'>Lycurgus</name> administered the Athenian state treasury from <date  value='-336'>336</date> until his death. During his tenure he increased revenues, enlarged the fleet and renovated its dockyards, and oversaw a public building program. In addition, he may have reorganized the ephebic system, under which Athenian men in their first two years of adulthood underwent military training and patrolled the border of <placeName  key='Attica'>Attica</placeName>.</p>
+
+<p >An extremely pious man, <name  type='ancientAuthor'>Lycurgus</name> legislated often regarding religious cults and festivals. He also saw himself as a moral reformer; as such he involved himself in numerous prosecutions, favoring especially the procedure of <term ><xref  n='law_glossary@eisangelia' type='xref'>eisangelia</xref></term> (impeachment). His sole surviving speech, <bibl  author='Lycurgus' n='Lyc. 1' work='Lyc. 1'><soCalled >Against Leocrates</soCalled></bibl>, was delivered in an impeachment for treason. Some of his contemporaries, including <name  type='ancientAuthor'>Hypereides</name>, objected that <name  type='ancientAuthor'>Lycurgus</name> was overly zealous in his use of <term ><xref  n='law_glossary@eisangelia' type='xref'>eisangelia</xref></term> and impeached men for petty offenses. So vigorous was <name  type='ancientAuthor'>Lycurgus</name> in his prosecution of wrongdoers that it was said that he anointed his pen not with ink but with death (<bibl  author='Plutarch' n='Plut. Mor. 841e' work='Plut. Mor.'>[Plut.] <title >Moralia</title> 841e</bibl>). In <dateRange  from='-307' to='-306'>307/6</dateRange> the Athenians honored <name  type='ancientAuthor'>Lycurgus</name>’ memory by erecting a bronze statue of him in the <name  n='Ceramicus' type='site'>Ceramicus</name>. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+</div0>
+
+ 
+
+<div0  id='apollodorus' n='apollodorus' type='section'>
+<head >Apollodoros</head>
+
+<p >[This biography was written by Konstantinos Kapparis]</p>
+
+<p ><name  type='ancientAuthor'>Apollodoros</name>, son of <name  type='person'>Pasion</name> of <name  type='deme'>Acharnai</name>. <name  type='ancientAuthor'>Apollodoros</name> was born in <date  value='-394'>394</date> BC. He was the son of the wealthy banker <name  type='person'>Pasion</name> and his wife <name  type='person'>Archippe</name>. <name  type='ancientAuthor'>Apollodoros</name> was brought up in an affluent household and as a young man he was rather ostentatious, perhaps trying to overcome prejudice among the upper strata of Athenian society for his humble origins (see <bibl  n='J. Trevett Apollodoros, the Son of Pasion, Oxford 1992' primary='NO'>J. Trevett <title >Apollodoros, the Son of Pasion</title>, Oxford 1992</bibl>). He tells us that he walked fast and had a loud voice. He married the daughter of <name  type='person'>Deinias</name> of <name  type='deme'>Athmonon</name>, and had two daughters, one of whom was married to his brother-in-law <name  type='person'>Theomnestos</name>. He had political ambitions, served as a member of the <xref  n='council' type='xref'>Boule</xref> in <dateRange  from='-348' to='-347'>348/7</dateRange>, introduced a decree seeking to expand the resources available for the campaign against <name  type='person'>Philip</name>, remained a staunch supporter of the anti-Macedonian party, and maintained political alliances with prominent Athenians such as <name  type='ancientAuthor'>Demosthenes</name>, and even <name  type='person'>Euboulos</name> in his final years in office. After the death of his father he engaged in prolonged litigation with his younger brother <name  type='person'>Pasikles</name> over the estate of <name  type='person'>Pasion</name>. Of the speeches delivered in these court cases we only have the second speech <soCalled >Against Stephanos</soCalled> (<bibl  author='Apollodorus' n='Dem. 46' work='Dem. 46'>Dem. 46</bibl>) written by the hand of <name  type='ancientAuthor'>Apollodoros</name>. This text is a valuable source of Athenian law because the strategy of <name  type='ancientAuthor'>Apollodoros</name> in this case was to hit the jury with a barrage of statutes governing inheritance and succession in order to suggest that the law was on his side.</p>
+
+<p >Another six speeches transmitted in the manuscripts of <name  type='ancientAuthor'>Demosthenes</name> were written by <name  type='ancientAuthor'>Apollodoros</name> (in chronological order: <bibl  author='Apollodorus' n='Dem. 53' work='Dem. 53'>Dem. 53</bibl> <soCalled >Against Nikostratos,</soCalled> <bibl  author='Apollodorus' n='Dem. 52' work='Dem. 52'>Dem. 52</bibl> <soCalled >Against <name  type='person'>Kallippos</name>,</soCalled> <bibl  author='Apollodorus' n='Dem. 49' work='Dem. 49'>Dem. 49</bibl> <soCalled >Against <name  type='person'>Timotheos</name>,</soCalled> <bibl  author='Apollodorus' n='Dem. 50' work='Dem. 50'>Dem. 50</bibl> <soCalled >Against Polycles,</soCalled> <bibl  author='Apollodorus' n='Dem. 47' work='Dem. 47'>Dem. 47</bibl> <soCalled >Against <name  type='person'>Euergos</name> and <name  type='person'>Mnesiboulos</name>,</soCalled> <bibl  author='Apollodorus' n='Dem. 59' work='Dem. 59'>Dem. 59</bibl> <soCalled >Against <name  type='person'>Neaira</name></soCalled>). The reason why these speeches survived is probably because they were mistaken for speeches of <name  type='ancientAuthor'>Demosthenes</name>. However, for us this was a fortunate mistake, as <name  type='ancientAuthor'>Apollodoros</name> had detailed knowledge of Athenian law and legal procedure, and was always eager to quote laws, decrees, oaths, and other such documents in his speeches. The strengths of <name  type='ancientAuthor'>Apollodoros</name> as an orator lie in his legal expertise, a truly captivating narrative, skillful manipulation of the jury’s prejudices and fears, morally ambiguous, fascinating characters, and an overall richness that has made his speeches popular samples of Attic <name  type='ancientGenre'>oratory</name>. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+</div0>
+
+ 
+
+<div0  id='dinarchus' n='dinarchus' type='section'>
+<head >Deinarchus</head>
+
+<p ><name  type='ancientAuthor'>Deinarchus</name> son of <name  type='person'>Sostratus</name> (ca. <dateRange  from='-360' to='-291'>360-post 292/1</dateRange>) was a <xref  n='metic' type='xref'>metic</xref> from <placeName  key='Corinth'>Corinth</placeName>. After studying <name  type='ancientGenre'>rhetoric</name> under <name  type='ancientAuthor'>Theophrastus</name> at the <name  n='Lyceum' type='site'>Lyceum</name>, he enjoyed a long and successful career as a speechwriter. He composed speeches for one of the special prosecutors in the <name  type='person'>Harpalus</name> affair, a scandal in which many prominent Athenians were prosecuted for corruption. His three surviving orations (<bibl  author='Dinarchus' n='Din. 1' work='Din. 1'>1 <soCalled >Against Demosthenes</soCalled></bibl>, <bibl  author='Dinarchus' n='Din. 2' work='Din. 2'>2 <soCalled >Against Aristogeiton</soCalled></bibl>, <bibl  author='Dinarchus' n='Din. 3' work='Din. 3'>3 <soCalled >Against Philocles</soCalled></bibl>) come from these trials. The last (and, according to many critics, the least) of the canonical Attic orators, <name  type='ancientAuthor'>Deinarchus</name> enjoyed the patronage of <name  type='person'>Demetrius</name> of <placeName  key='Phaleron'>Phaleron</placeName> during his decade in power (<dateRange  from='-317' to='-307'>317-307</dateRange>). When <name  type='person'>Demetrius I Poliorcetes</name> captured <placeName  key='Athens'>Athens</placeName> in <date  value='-307'>307</date>, <name  type='ancientAuthor'>Deinarchus</name> fled to <placeName  key='Chalcis'>Chalcis</placeName>, remaining there until <name  type='ancientAuthor'>Theophrastus</name> arranged his homecoming in <dateRange  from='-292' to='-291'>292/1</dateRange>. Soon thereafter he brought suit against <name  type='person'>Proxenus</name>, who hosted him upon his return; the subsequent fate of <name  type='ancientAuthor'>Deinarchus</name> is unknown. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

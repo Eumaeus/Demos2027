@@ -1,0 +1,77 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Aeschin. 1</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >November 24, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Tagging</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+
+<head ><bibl  author='Aeschines' n='Aeschin. 1' work='Aeschin. 1'>Aeschin. 1</bibl></head>
+<p >(<name  type='ancientAuthor'>Aeschines</name>, <title >Against <name  type='person'>Timarchus</name></title>, see also <name  n='oratory' type='ancientGenre'>Oratory</name>). This is a speech that <name  type='ancientAuthor'>Aeschines</name> composed and delivered in a trial before a <xref  n='lawcourt' type='xref'>jury</xref>. In <date  value='-346'>346 BCE</date>, <name  type='ancientAuthor'>Aeschines</name> and <name  type='ancientAuthor'>Demosthenes</name> served together on an embassy to <name  type='person'>Philip</name> of <placeName  key='Macedon'>Macedon</placeName>. The subject of the embassy was an alliance between <placeName  key='Athens'>Athens</placeName> and <name  type='person'>Philip</name>, and protection for <placeName  key='Phocis'>Phocis</placeName>, an ally of <placeName  key='Athens'>Athens</placeName> that was at war with <placeName  key='Thebes'>Thebes</placeName>. The embassy was not a success, and in <date  value='-345'>345 BCE</date> <name  type='ancientAuthor'>Demosthenes</name> and <name  type='person'>Timarchus</name> brought charges of treason against <name  type='ancientAuthor'>Aeschines</name>, claiming that he had been bribed to betray Athenian interests to <name  type='person'>Philip</name> (Source for date: <bibl >E. M. Harris, <title >Aeschines and Athenian Politics</title> [Oxford, 1995]</bibl>). In order to delay his own treason trial, <name  type='ancientAuthor'>Aeschines</name> brought charges against <name  type='person'>Timarchus</name>, alleging that he had been a prostitute, which was illegal for an Athenian Citizen. <name  type='ancientAuthor'>Demosthenes</name> defended <name  type='person'>Timarchus</name> (that speech is lost), but <name  type='ancientAuthor'>Aeschines</name> won his case. Thus, <name  type='ancientAuthor'>Aeschines</name>’ tactic worked, and <name  type='ancientAuthor'>Demosthenes</name> (alone) waited until 343 BCE to resume his prosecution (see <bibl  author='Aeschines' n='Aeschin. 2' work='Aeschin. 2'>Aeschin. 2</bibl>, <bibl  author='Demosthenes' n='Dem. 19' work='Dem. 19'>Dem. 19</bibl>). (See also the genre <name  type='ancientGenre'>Oratory</name>.)</p>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

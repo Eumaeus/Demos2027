@@ -1,0 +1,78 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dem. 20</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+<date >November 25, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+<item >Polished Markup</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+
+<head ><bibl  author='Demosthenes' n='Dem. 20' work='Dem. 20'>Dem. 20</bibl></head>
+<p >(<name  type='ancientAuthor'>Demosthenes</name>, <title >Against <name  type='person'>Leptines</name></title>; see also <name  n='oratory' type='ancientGenre'>Oratory</name>). <name  type='ancientAuthor'>Demosthenes</name> delivered this speech in <date  value='-355'>355 BCE</date>, and it is the first speech he made on a public matter (Source for date: <bibl >J.H. Vince, <title >Demosthenes I</title> [Cambridge, Mass.; Loeb Classical Library; 1930] 487</bibl>). The speech was delivered as part of a <quote >prosecution for illegal legislation</quote> (<foreign  lang='grc'>γραφὴ παρανόμων</foreign>). The case was this: the Athenian democracy relied on its wealthy citizens to pay for certain public works; these were called <soCalled ><xref  n='Liturgies' type='xref'>liturgies</xref></soCalled> (<foreign  lang='grc'>λειτουγίαι</foreign>) (see the article, <xref  n='Liturgies' type='xref'>Liturgies</xref>). Occasionally, too, the democracy would honor one of its citizens by granting him immunity from <xref  n='Liturgies' type='xref'>liturgies</xref>—he and his descendants would no longer be called upon to pay for a service. In <date  value='-357'>357 BCE</date>, a man named <name  type='person'>Leptines</name> had proposed a law that would end all such exceptions from <xref  n='Liturgies' type='xref'>liturgies</xref>, thus providing <placeName  key='Athens'>Athens</placeName> with additional sources of funds. The law was approved by the <xref  n='Nomothetae' type='xref'>Nomothetae</xref> (see also <xref  n='Assembly' type='xref'>Assembly</xref>; at <bibl  author='Demosthenes' n='Dem. 20.144' work='Dem. 20'>Dem. 20.144</bibl>, <name  type='ancientAuthor'>Demosthenes</name> says that more than a year had elapsed between the passage of the law and the trial). Two other Athenians had brought a charge of illegal legislation against <name  type='person'>Leptines</name>, but let the case drop (<bibl  author='Demosthenes' n='Dem. 20.145' work='Dem. 20'>Dem. 20.145</bibl>). A second charge was brought against the law, and <name  type='ancientAuthor'>Demosthenes</name> gave this speech making the case against it. <name  type='person'>Leptines</name> himself spoke in the law’s defense (<bibl  author='Demosthenes' n='Dem. 20.146' work='Dem. 20'>Dem. 20.146</bibl>). </p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

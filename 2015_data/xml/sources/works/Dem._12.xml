@@ -1,0 +1,78 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dem. 12</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+<date >November 25, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+<item >Polished Markup</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+
+<head ><bibl  author='Demosthenes' n='Dem. 12' work='Dem. 12'>Dem. 12</bibl></head>
+<p >(<name  type='ancientAuthor'>Demosthenes</name>, <title ><name  type='person'>Philip</name>’s Letter</title>; see also <name  n='oratory' type='ancientGenre'>Oratory</name>). In <date  value='-340'>340 BCE</date> <name  type='person'>Philip of Macedon</name> sent a letter to <placeName  key='Athens'>Athens</placeName> complaining about Athenian acts of hostility toward him in the immediately preceding years (source for date: <bibl >J.H. Vince, <title >Demosthenes I</title> [Cambridge, Mass.; Loeb Classical Library; 1930] 316</bibl>). This letter arrived while <name  type='person'>Philip</name> was besieging <placeName  key='Perinthus'>Perinthus</placeName>, a coastal town in <placeName  key='Thrace'>Thrace</placeName>. <name  type='person'>Philip</name> had also recently attacked <placeName  key='Byzantium'>Byzantium</placeName> on the <placeName  key='Black Sea'>Black Sea</placeName>, but that city, with help from <placeName  key='Athens'>Athens</placeName>, resisted him. A text of the letter from <name  type='person'>Philip</name> appears in <bibl  author='Demosthenes' n='Dem. 18' work='Dem. 18'>Dem. 18</bibl>, but that is widely thought to be a later forgery, rather than the actual text of the letter (source: <bibl >J.H. Vince, <title >Demosthenes I</title> [Cambridge, Mass.; Loeb Classical Library; 1930] 316</bibl>). This work, <bibl  author='Demosthenes' n='Dem. 12' work='Dem. 12'>Dem. 12</bibl>, also claims to contain the text of <name  type='person'>Philip</name>’s letter. Although it is certainly not by <name  type='ancientAuthor'>Demosthenes</name>, nor does it claim to be, it has been included in his body of works, and is now referred to as <bibl  author='Demosthenes' n='Dem. 12' work='Dem. 12'><soCalled >Dem. 12</soCalled></bibl>. We have a text, <bibl  author='Demosthenes' n='Dem. 11' work='Dem. 11'>Dem. 11</bibl>, that is ostensibly <name  type='ancientAuthor'>Demosthenes</name> ’ public reply to <name  type='person'>Philip</name>’s letter, a speech given in <placeName  key='Athens'>Athens</placeName>. (Source: <bibl >J.H. Vince, <title >Demosthenes I</title> [Cambridge, Mass.; Loeb Classical Library; 1930] 316-317</bibl>). </p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

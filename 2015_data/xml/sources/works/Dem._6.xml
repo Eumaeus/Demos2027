@@ -1,0 +1,74 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dem. 6</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+
+<head ><bibl  author='Demosthenes' n='Dem. 6' work='Dem. 6'>Dem. 6</bibl></head>
+<p >(<name  type='ancientAuthor'>Demosthenes</name>, <title >Second Philippic</title>, see also <name  n='oratory' type='ancientGenre'>Oratory</name>). This is a speech that <name  type='ancientAuthor'>Demosthenes</name> gave at a meeting of the <xref  n='Assembly' type='xref'>Assembly</xref>, and then published later. He delivered this speech sometime in <date  value='-344'>344 BCE</date> or shortly afterwards (source for date: <bibl >J.H. Vince, <title >Demosthenes I</title> [Cambridge, Mass.; Loeb Classical Library; 1930] 123</bibl>). In <date  value='-344'>344 BCE</date>, <name  type='person'>Philip</name> of <placeName  key='Macedon'>Macedon</placeName> had gotten involved in an ongoing conflict in the <placeName  key='Peloponnese'>Peloponnese</placeName>: <placeName  key='Argos'>Argos</placeName>, <placeName  key='Messene'>Messene</placeName>, and <placeName  key='Arcadia'>Arcadia</placeName>, whose principle city was <placeName  key='Megalopolis'>Megalopolis</placeName>, were resisting <placeName  key='Sparta'>Sparta</placeName>, which had traditionally dominated the <placeName  key='Peloponnese'>Peloponnese</placeName>. <name  type='person'>Philip</name> provided those cities with mercenaries and money. <placeName  key='Athens'>Athens</placeName>, which was supportive of <placeName  key='Sparta'>Sparta</placeName>, sent an embassy to the <placeName  key='Peloponnese'>Peloponnese</placeName> to try to counteract <name  type='person'>Philip</name>'s influence. <name  type='ancientAuthor'>Demosthenes</name> was a member of that embassy, which does not seem to have been successful. After the embassy had returned to <placeName  key='Athens'>Athens</placeName>, envoys from <name  type='person'>Philip</name>, <placeName  key='Argos'>Argos</placeName>, and <placeName  key='Messene'>Messene</placeName> came before the Athenian <xref  n='Assembly' type='xref'>Assembly</xref> to complain of Athenian interference. This speech is the published version of a speech that <name  type='ancientAuthor'>Demosthenes</name> gave on that occasion, in which he complains of how some of his fellow Athenians have taken <name  type='person'>Philip</name>'s side and advocated a misguided policy. He proposes that <placeName  key='Athens'>Athens</placeName> send a reply to <name  type='person'>Philip</name>'s complaints, but the details of that proposal are lost. (See also, <bibl  author='Demosthenes' n='Dem. 4' work='Dem. 4'>Dem. 4</bibl>, <bibl  author='Demosthenes' n='Dem. 9' work='Dem. 9'>Dem. 9</bibl>, <bibl  author='Demosthenes' n='Dem. 10' work='Dem. 10'>Dem. 10</bibl>—all speeches urging opposition to <name  type='person'>Philip</name>, and <bibl  author='Demosthenes' n='Dem. 16' work='Dem. 16'>Dem. 16</bibl>, <title >For the Megalopolitans</title>).</p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

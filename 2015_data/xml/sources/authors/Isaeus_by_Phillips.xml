@@ -1,0 +1,82 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+			<titleStmt >
+				<title >Isaeus</title>
+				<author >David D. Phillips</author>
+				<sponsor >
+				<persName >Adriaan Lanni, ed.</persName>
+					<name >Athenian Law in its Democratic Context</name>
+					<orgName >Center for Hellenic Studies On-line Discussion Series</orgName>
+				</sponsor>
+			</titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dē mos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >March 27, 2003</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >initial markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  type='ancientAuthor'>Isaeus</name></head>
+
+<p >This article was originally written for the online discussion series <soCalled >Athenian Law in its Democratic Context,</soCalled> organized by Adriaan Lanni and sponsored by Harvard University’s <xref  n='http://chs.harvard.edu' type='url'>Center for Hellenic Studies</xref>.</p>
+
+<p ><name  type='ancientAuthor'>Isaeus</name> son of <name  type='person'>Diagoras</name> (ca. <dateRange  from='-420' to='-343'>420-post 344/3</dateRange>) is one of the least well-known Attic orators. The ancients themselves could not agree on whether he was Athenian or <placeName  key='Chalcidice'>Chalcidian</placeName> by birth. A student of <name  type='ancientAuthor'>Isocrates</name>, he worked as a speechwriter and also taught the art of <name  type='ancientGenre'>rhetoric</name>; his most famous student was <name  type='ancientAuthor'>Demosthenes</name>. <name  type='ancientAuthor'>Isaeus</name>’ specialty was inheritance law, a difficult and fruitful area of litigation even by Athenian standards (<bibl  author='Aristotle' n='Aristot. Ath. Pol. 9.2' work='Aristot. Ath. Pol.'>[Arist.] <title >Ath. Pol.</title> 9.2</bibl>). The eleven speeches of <name  type='ancientAuthor'>Isaeus</name> which survive entire (<bibl  author='Isaeus' n='Isaeus 1' work='Isaeus 1'>1</bibl>-<bibl  author='Isaeus' n='Isaeus 11' work='Isaeus 11'>11</bibl>) are all concerned, directly or indirectly, with inheritance disputes; the speech <bibl  author='Isaeus' n='Isaeus 12' work='Isaeus 12'><soCalled >For Euphiletus</soCalled> (12)</bibl> deals with the restoration of <xref  n='citizenship' type='xref'>citizenship</xref>. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+<byline >David D. Phillips</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

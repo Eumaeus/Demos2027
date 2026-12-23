@@ -1,0 +1,73 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dem. 8</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+<div0  n='Description' type='Description'>
+<head ><bibl  author='Demosthenes' n='Dem. 8' work='Dem. 8'>Dem. 8</bibl></head>
+<p >(<name  type='ancientAuthor'>Demosthenes</name>, <title >On the <placeName  key='Chersonese'>Chersonese</placeName></title>, see also <name  n='oratory' type='ancientGenre'>Oratory</name>). The <placeName  key='Chersonese'>Chersonese</placeName> is a large peninsula extending into the <placeName  key='Aegean Sea'>Aegean Sea</placeName> from the north, in the territory of <placeName  key='Thrace'>Thrace</placeName>. <placeName  key='Athens'>Athens</placeName> had been interested in this area since the <dateRange  from='-530' to='-500'>late 6th century</dateRange>, because of its position on sailing route taken by ships bringing grain from the <placeName  key='Black Sea'>Black Sea</placeName> to <placeName  key='Athens'>Athens</placeName>. In the <dateRange  from='-360' to='-330'>middle of the 4th century</dateRange>, when <name  type='person'>Cotys</name>, the chief king of <placeName  key='Thrace'>Thrace</placeName>, died, the territory was divided between <name  type='person'>Amadocus</name> and <name  type='person'>Cersobleptes</name>, the son of <name  type='person'>Cotys</name>. <name  type='person'>Philip</name> of <placeName  key='Macedon'>Macedon</placeName> supported <name  type='person'>Amadocus</name>, and the Athenians supported <name  type='person'>Cersobleptes</name>. In the years before <date  value='-346'>346 BCE</date> (the year of the <soCalled >Peace of Philocrates</soCalled>, see <bibl  author='Demosthenes' n='Dem. 18' work='Dem. 18'>Dem. 18</bibl>, <bibl  author='Demosthenes' n='Dem. 19' work='Dem. 19'>Dem. 19</bibl>, <bibl  author='Aeschines' n='Aeschin. 2' work='Aeschin. 2'>Aeschin. 2</bibl>, <bibl  author='Aeschines' n='Aeschin. 3' work='Aeschin. 3'>Aeschin. 3</bibl>) <name  type='person'>Philip</name> and <name  type='person'>Amadocus</name> had defeated <name  type='person'>Cersobleptes</name>, who became a vassal of <name  type='person'>Philip</name>. Sometime around <date  value='-342'>342</date>, <placeName  key='Athens'>Athens</placeName> send a <xref  n='Military' type='xref'>general</xref> <name  type='person'>Diopithes</name> to wage war in the <placeName  key='Chersonese'>Chersonese</placeName>, who captured some territory under <name  type='person'>Philip</name>'s control. <name  type='person'>Philip</name> retaliated, leading to a minor war in <placeName  key='Thrace'>Thrace</placeName>. In <date  value='-341'>341</date>, <name  type='person'>Philip</name> sent an embassy to <placeName  key='Athens'>Athens</placeName> to complain of <placeName  key='Athens'>Athens</placeName>' aggression. <name  type='ancientAuthor'>Demosthenes</name> delivered this speech in the <xref  n='Assembly' type='xref'>Assembly</xref> and succeeded in persuading his fellow citizens to continue to support their <xref  n='Military' type='xref'>general</xref> <name  type='person'>Diopithes</name>. </p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+
+</body>
+</text>
+</TEI.2>

@@ -1,0 +1,84 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+			<titleStmt >
+				<title >Isocrates</title>
+				<author >David D. Phillips</author>
+				<sponsor >
+				<persName >Adriaan Lanni, ed.</persName>
+					<name >Athenian Law in its Democratic Context</name>
+					<orgName >Center for Hellenic Studies On-line Discussion Series</orgName>
+				</sponsor>
+			</titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dē mos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >March 27, 2003</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >initial markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  type='ancientAuthor'>Isocrates</name></head>
+
+<p >This article was originally written for the online discussion series <soCalled >Athenian Law in its Democratic Context,</soCalled> organized by Adriaan Lanni and sponsored by Harvard University’s <xref  n='http://chs.harvard.edu' type='url'>Center for Hellenic Studies</xref>.</p>
+
+<p ><name  type='ancientAuthor'>Isocrates</name> son of <name  type='person'>Theodorus</name> (<dateRange  from='-436' to='-388'>436-338</dateRange>) came from a prosperous Athenian family and studied <name  type='ancientGenre'>philosophy</name> as well as <name  type='ancientGenre'>rhetoric</name> in his youth. For roughly a decade after the Peloponnesian War, which greatly reduced his family’s assets, <name  type='ancientAuthor'>Isocrates</name> worked as a speechwriter; six of his forensic speeches (<bibl  author='Isocrates' n='Isoc. 16' work='Isoc. 16'>16</bibl>-<bibl  author='Isocrates' n='Isoc. 21' work='Isoc. 21'>21</bibl>) survive. Around <date  value='-390'>390</date>, however, he gave up speechwriting (a profession he would later vilify) and turned to teaching. <name  type='ancientAuthor'>Isocrates</name>’ educational program professed to combine the art of <name  type='ancientGenre'>rhetoric</name> with the pursuit of morality; he thus distinguished himself both from pure theoreticians and from those concerned only with persuasion regardless of truth. His students included the historians <name  type='ancientAuthor'>Theopompus</name> of <placeName  key='Chios'>Chios</placeName> and <name  type='ancientAuthor'>Ephorus</name> of <placeName  key='Cyme'>Cyme</placeName>, the orators <name  type='ancientAuthor'>Isaeus</name>, <name  type='ancientAuthor'>Hypereides</name>, and <name  type='ancientAuthor'>Lycurgus</name>, and the general <name  type='person'>Timotheus</name>.</p>
+
+<p ><name  type='ancientAuthor'>Isocrates</name> did not participate in Athenian politics in person; he attempted to influence policy by publishing written pamphlets and letters rather than by delivering speeches in the <xref  n='Assembly' type='xref'>Assembly</xref>. Although he was careful to employ the rhetoric of democracy, <name  type='ancientAuthor'>Isocrates</name> displayed marked oligarchic tendencies; for example, in the <bibl  author='Isocrates' n='Isoc. 7' work='Isoc. 7'><soCalled >Areopagiticus</soCalled> (7)</bibl>. He also made his voice heard regarding foreign policy: he was a strident advocate of panhellenism, and his foremost goal was a united Greek invasion of <placeName  key='Persia'>Persia</placeName>. In the <bibl  author='Isocrates' n='Isoc. 4' work='Isoc. 4'><soCalled >Panegyricus</soCalled> (4)</bibl>, published in <date  value='-380'>380</date> after at least ten years of composition, <name  type='ancientAuthor'>Isocrates</name> proposed an expedition under the joint command of <placeName  key='Athens'>Athens</placeName> and <placeName  key='Sparta'>Sparta</placeName>. But the subsequent rise of <name  type='person'>Philip II</name> of <placeName  key='Macedon'>Macedon</placeName> provided <name  type='ancientAuthor'>Isocrates</name> with a new choice of hegemon, and he appealed repeatedly to <name  type='person'>Philip</name> (in the <bibl  author='Isocrates' n='Isoc. 5' work='Isoc. 5'><soCalled >Philippus</soCalled> (5)</bibl> of <date  value='-346'>346</date> and in <bibl  author='Isocrates' n='Isoc. L. 2' work='Isoc. L. 2'>Epistles 2</bibl> and <bibl  author='Isocrates' n='Isoc. L. 3' work='Isoc. L. 3'>3</bibl>) to lead the Greeks against <placeName  key='Persia'>Persia</placeName>. Disappointed by the results of the battle of <placeName  key='Chaeroneia'>Chaeroneia</placeName> in <date  value='-338'>338</date>, <name  type='ancientAuthor'>Isocrates</name> starved himself to death, and thus did not live to see his proposal put into effect by <name  type='person'>Philip</name>’s son and successor, <name  type='person'>Alexander the Great</name>. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+<byline >David D. Phillips</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

@@ -1,0 +1,79 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dem. 30</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >November 25, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Polished Markup</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+
+<head ><bibl  author='Demosthenes' n='Dem. 30' work='Dem. 30'>Dem. 30</bibl></head>
+<p >(<name  type='ancientAuthor'>Demosthenes</name>, <title >Against <name  type='person'>Onetor</name> I</title>; see also <name  n='oratory' type='ancientGenre'>Oratory</name>). After <name  type='ancientAuthor'>Demosthenes</name> won his suit against <name  type='person'>Aphobus</name> (see <bibl  author='Demosthenes' n='Dem. 27' work='Dem. 27'>Dem. 27</bibl>, <bibl  author='Demosthenes' n='Dem. 28' work='Dem. 28'>Dem. 28</bibl>, <bibl  author='Demosthenes' n='Dem. 29' work='Dem. 29'>Dem. 29</bibl>), <name  type='person'>Aphobus</name> was condemned to pay 10 talents in damages (see <xref  n='Money' type='xref'>Money</xref>). But he managed to place most of his property out of the reach of <name  type='ancientAuthor'>Demosthenes</name> or the courts, and move himself to <placeName  key='Megara'>Megara</placeName>. He did own a farm in <placeName  key='Athens'>Athens</placeName>, which <name  type='ancientAuthor'>Demosthenes</name> tried to seize as part of the settlement (the farm was worth one talent). But <name  type='person'>Aphobus</name>’ brother-in-law, <name  type='person'>Onetor</name>, was living on the farm, and claimed that the farm was mortgaged to him. This speech is from a <soCalled >suit for ejectment</soCalled> (<foreign  lang='grc'>δίκη ἐξούλης</foreign>), by which <name  type='ancientAuthor'>Demosthenes</name> tried to remove <name  type='person'>Onetor</name> from the farm and to take possession of the farm himself. <bibl  author='Demosthenes' n='Dem. 30' work='Dem. 30'>Dem. 30</bibl>, the present speech, was the first speech <name  type='ancientAuthor'>Demosthenes</name> gave at the trial. <bibl  author='Demosthenes' n='Dem. 31' work='Dem. 31'>Dem. 31</bibl> was the speech <name  type='ancientAuthor'>Demosthenes</name> gave in response to <name  type='person'>Onetor</name>’s defense.<name  type='ancientAuthor'> </name></p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+
+</body>
+</text>
+</TEI.2>

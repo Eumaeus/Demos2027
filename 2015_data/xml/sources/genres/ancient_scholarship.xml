@@ -1,0 +1,73 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Ancient Scholarship</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  n='ancient scholarship' type='ancientGenre'>Ancient Scholarship</name></head>
+<p >Just as modern scholars read and comment on the work of ancient historians, orators, and poets, so too did ancient scholars. Scholars like <name  type='ancientAuthor'>Dionysius</name> of <placeName  key='Halicarnassus'>Halicarnassus</placeName>, <name  type='ancientAuthor'>Libanius</name>, or <name  type='ancientAuthor'>Didymus</name> wrote commentaries on ancient authors and works. These ancient scholars addressed issues of style (<quote >What are the defining characteristics of <name  type='ancientAuthor'>Demosthenes</name>’ rhetorical style?</quote>) authorship (<quote >Did <name  type='ancientAuthor'>Demosthenes</name> actually write the speech <title >On <placeName  key='Halonnesus'>Halonnesus</placeName>?</title>,</quote> see <bibl  author='Demosthenes' n='Dem. 7' work='Dem. 7'>Dem. 7</bibl>), or details of content (<quote >When <name  type='ancientAuthor'>Homer</name> mentions a door-lock, what kind of door-lock is he describing?</quote>). While these ancient scholars were just as likely to make mistakes as modern scholars, they did have access to many works that have not survived to the present day. A significant work in this genre is the <rs  n='http://www.stoa.org/sol/' type='uri'><name  type='ancientAuthor'>Suda</name></rs>, a historical encyclopedia from the <dateRange  from='900' to='999'>10th century CE</dateRange>, that provides many quotations from lost authors, discussions of word-usage, and historical anecdotes.</p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

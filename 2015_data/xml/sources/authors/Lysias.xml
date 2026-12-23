@@ -1,0 +1,77 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Lysias</title>
+    <author >Christopher Cotten</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >November 20, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Refining Tagging</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  type='ancientAuthor'>Lysias</name></head>
+<p >Born about <date  value='-458'>458 BCE</date>, died in <date  value='-380'>380 BCE</date> (source for dates: <bibl  n='OCD3'><title >OCD</title><edition >3</edition></bibl>).  He was the son of <name  type='person'>Cephalus</name>, a shield-maker from <placeName  key='Syracuse'>Syracuse</placeName> in <placeName  key='Sicily'>Sicily</placeName>, who was invited by <name  type='person'>Pericles</name> to take up residence in <placeName  key='Athens'>Athens</placeName> around <date  value='-470'>470 BCE</date> (source for date:  <bibl >W.R.M. Lamb, <title >Lysias</title> [Cambridge, Mass.; Loeb Classical Library; 1943] ix</bibl>).  Shortly after his father’s death, <name  type='ancientAuthor'>Lysias</name> moved with his older brother <name  type='person'>Polemarchus</name> to <placeName  key='Thurii'>Thurii</placeName>, an Athenian colony in southern <placeName  key='Italy'>Italy</placeName>.  After the failure of the Athenian expedition against <placeName  key='Sicily'>Sicily</placeName> (<date  value='-413'>413 BCE</date>), <name  type='ancientAuthor'>Lysias</name> and <name  type='person'>Polemarchus</name> were expelled from the colony at which time they returned to <placeName  key='Athens'>Athens</placeName> to take up residence.  In <date  value='-403'>403 BCE</date> (source for dates:  <bibl  n='OCD3'><title >OCD</title><edition >3</edition></bibl>), both <name  type='ancientAuthor'>Lysias</name> and <name  type='person'>Polemarchus</name> were arrested by the <xref  n='Thirty Tyrants' type='xref'>Thirty Tyrants</xref>.  <name  type='ancientAuthor'>Lysias</name> escaped to <placeName  key='Megara'>Megara</placeName>; <name  type='person'>Polemarchus</name>, however, was executed.  Later, after the overthrow of the <xref  n='Thirty Tyrants' type='xref'>Thirty Tyrants</xref>, <name  type='ancientAuthor'>Lysias</name> returned to <placeName  key='Athens'>Athens</placeName> and was granted <xref  n='citizenship' type='xref'>citizenship</xref> on a motion moved by <name  type='person'>Thrasybulus</name>.  Due to a technical irregularity in the grant, <name  type='ancientAuthor'>Lysias</name>’ <xref  n='citizenship' type='xref'>citizenship</xref> was soon overturned.  He spent the remainder of his life writing speeches on behalf of litigants.  A total of thirty-five works have survived which are attributed to <name  type='ancientAuthor'>Lysias</name>. (See also the genre of <name  n='oratory' type='ancientGenre'>Oratory</name>.)</p>    
+<byline >Christopher Cotten</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

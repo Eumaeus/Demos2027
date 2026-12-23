@@ -1,0 +1,78 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Isocrates</title>
+    <author >Christopher Cotten</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >November 20, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Refining Tagging</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  type='ancientAuthor'>Isocrates</name></head>
+<p >Born <date  value='-436'>436 BCE</date>, died <date  value='-338'>338 BCE</date> (source for date:  <bibl  n='OCD3'><title >OCD</title><edition >3</edition></bibl>).  <name  type='ancientAuthor'>Isocrates</name> was the child of a wealthy flute-manufacturer who gave him an excellent education.  He is said to have studied under <name  type='ancientAuthor'>Prodicus</name>, <name  type='ancientAuthor'>Gorgias</name>, <name  type='person'>Tisias</name>, <name  type='person'>Theramenes</name>, and <name  type='person'>Socrates</name>.  <name  type='ancientAuthor'>Isocrates</name> spent the decade of the <dateRange  from='-399' to='-390'>390s</dateRange> writing speeches.  However, much of the rest of <name  type='ancientAuthor'>Isocrates</name>’ life was dedicated to teaching; he established a school at <placeName  key='Athens'>Athens</placeName> sometime before <date  value='-386'>386 BCE</date> (source for date: <bibl  n='OCD3'><title >OCD</title><edition >3</edition></bibl>).  Among his students were the orators <name  type='ancientAuthor'>Hyperides</name> and <name  type='ancientAuthor'>Isaeus</name>, the historians <name  type='ancientAuthor'>Ephorus</name> and <name  type='ancientAuthor'>Theopompus</name>, and the atthidographer <name  type='ancientAuthor'>Androtion</name>.  <name  type='ancientAuthor'>Isocrates</name>’ works are characterised by expressions of great love of <placeName  key='Athens'>Athens</placeName> and by the promotion of ideas of Panhellenism, whereby, in his view, all of the Greek peoples could unite and declare war on the barbarous Persians.  Of his works, twenty-one discourses on a wide range of topics and nine letters survive, most of which are considered to be genuine. (See also the genre of <name  n='oratory' type='ancientGenre'>Oratory</name>.)</p>
+<byline >Christopher Cotten</byline>
+</div0>
+
+
+
+</body>
+</text>
+</TEI.2>

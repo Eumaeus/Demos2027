@@ -1,0 +1,81 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Aeschines</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >December 13, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >added picture</item>
+</change>
+<change >
+  <date >November 20, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Refining Tagging</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  type='ancientAuthor'>Aeschines</name></head>
+<p ><xref  n='http://www.perseus.tufts.edu/cgi-bin/image?lookup=1997.99.0389' type='url'><figure  n='1997.99.0389.jpeg' rend='left'/></xref><dateRange  from='-397' to='-322'>c.397-c.322 BCE</dateRange> (source: <bibl ><title >OCD</title><edition >3</edition></bibl>). <name  type='ancientAuthor'>Aeschines</name> was an Athenian orator (see <name  n='oratory' type='ancientGenre'>Oratory</name>) who is most famous for his speeches in opposition to <name  type='ancientAuthor'>Demosthenes</name>, beginning with a dispute over the outcome of an embassy to <name  type='person'>Philip</name> of <placeName  key='Macedon'>Macedon</placeName> in <date  value='-346'>346 BCE</date>. These exchanges provide us with much of what we know about the relationship between <placeName  key='Athens'>Athens</placeName> and <placeName  key='Macedonia'>Macedonia</placeName> during the <dateRange  from='-350' to='-335'>middle of the 4th century</dateRange>; they are particularly valuable because they show us two sides of the issues of the day (cf. <bibl  n='Dem. 18'>Dem. 18</bibl>, <bibl  n='Dem. 19'>Dem. 19</bibl>, <bibl  n='Aeschin. 2'>Aeschin. 2</bibl>, <bibl  n='Aeschin. 3'>Aeschin. 3</bibl>). (See also the genre of <name  n='oratory' type='ancientGenre'>Oratory</name>.)</p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

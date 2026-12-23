@@ -1,0 +1,78 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dem. 16</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+<date >November 25, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+<item >Polished Markup</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+
+<head ><bibl  author='Demosthenes' n='Dem. 16' work='Dem. 16'>Dem. 16</bibl></head>
+<p >(<name  type='ancientAuthor'>Demosthenes</name>, <title >For the People of <placeName  key='Megalopolis'>Megalopolis</placeName></title>; see also <name  n='oratory' type='ancientGenre'>Oratory</name>). <placeName  key='Megalopolis'>Megalopolis</placeName> was a relatively new city in the area called <placeName  key='Arcadia'>Arcadia</placeName>, in the <placeName  key='Peloponnese'>Peloponnese</placeName>. It had been founded in <date  value='-371'>371 BCE</date> after <placeName  key='Thebes'>Thebes</placeName> defeated <placeName  key='Sparta'>Sparta</placeName> at the battle of <placeName  key='Leuctra'>Leuctra</placeName>. The Thebans intended for <placeName  key='Megalopolis'>Megalopolis</placeName> to serve as a capital city of <placeName  key='Arcadia'>Arcadia</placeName>, and to unite the region. They hoped that a united <placeName  key='Arcadia'>Arcadia</placeName> would limit <placeName  key='Sparta'>Sparta</placeName>’s power in the <placeName  key='Peloponnese'>Peloponnese</placeName>. But in <date  value='-353'>353 BCE</date>, <placeName  key='Thebes'>Thebes</placeName> was occupied by a war against <placeName  key='Phocis'>Phocis</placeName>, in central <placeName  key='Greece'>Greece</placeName>, and <placeName  key='Sparta'>Sparta</placeName> was free to assert control, once again, over the <placeName  key='Peloponnese'>Peloponnese</placeName>. The people of <placeName  key='Megalopolis'>Megalopolis</placeName> asked for <placeName  key='Athens'>Athens</placeName> to become their ally. In this speech, <name  type='ancientAuthor'>Demosthenes</name> argues before the Athenian <xref  n='Assembly' type='xref'>Assembly</xref> in favor of an alliance with <placeName  key='Megalopolis'>Megalopolis</placeName>. The Athenians did not take his advice, but followed a policy of neutrality advocated by <name  type='person'>Eubulus</name>. (Source for dates: <bibl >J.H. Vince, <title >Demosthenes I</title> [Cambridge, Mass.; Loeb Classical Library; 1930] 437</bibl>). </p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

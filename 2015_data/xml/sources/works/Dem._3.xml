@@ -1,0 +1,82 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dem. 3</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+<date >November 25, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+<item >Polished Markup</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>	
+	<workDescription >
+		<ancientAuthor  author='Demosthenes'/>
+		<ancientWork  work='Dem. 3'/>
+	</workDescription>
+
+<head ><bibl  author='Demosthenes' n='Dem. 3' work='Dem. 3'>Dem. 3</bibl></head>
+<p >(<name  type='ancientAuthor'>Demosthenes</name>’ <title >Third Olynthiac</title>; see also <name  n='oratory' type='ancientGenre'>Oratory</name>). This is a speech written and delivered by <name  type='ancientAuthor'>Demosthenes</name>, probably in the autumn of <date  value='-349'>349 BCE</date> (source: <bibl >J.H. Vince, <title >Demosthenes I</title> [Cambridge, Mass.; Loeb Classical Library; 1930] 2</bibl>; the date is based on a statement from <name  type='ancientAuthor'>Philochorus</name>). <name  type='ancientAuthor'>Demosthenes</name> gave a version of this speech at a meeting of the <xref  n='Assembly' type='xref'>Assembly</xref>, and then published it later. This is the third of <name  type='ancientAuthor'>Demosthenes</name>’ speeches in which he tried to persuade the Athenians to help the city of <placeName  key='Olynthus'>Olynthus</placeName> resist attack by <name  type='person'>Philip</name> of <placeName  key='Macedon'>Macedon</placeName>. After <name  type='ancientAuthor'>Demosthenes</name>’ <title >First Olynthiac</title> (<bibl  author='Demosthenes' n='Dem. 1' work='Dem. 1'>Dem. 1</bibl>), <placeName  key='Athens'>Athens</placeName> sent an armed force, but did not fund it sufficiently. In his <title >Second Olynthiac</title> (<bibl  author='Demosthenes' n='Dem. 2' work='Dem. 2'>Dem. 2</bibl>) he argued that the <xref  n='theoric fund' type='xref'>Theoric fund</xref> be spent on the war. That proposal was evidently declared unconstitutional, because here <name  type='ancientAuthor'>Demosthenes</name> argues for a revision of the law that would allow the <xref  n='theoric fund' type='xref'>Theoric fund</xref> to be used variously, in emergencies (see <bibl  author='Demosthenes' n='Dem. 1' work='Dem. 1'>Dem. 1</bibl>, <bibl  author='Demosthenes' n='Dem. 2' work='Dem. 2'>Dem. 2</bibl>). </p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

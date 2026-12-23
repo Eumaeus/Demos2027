@@ -1,0 +1,88 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+			<titleStmt >
+				<title >Andocides</title>
+				<author >David D. Phillips</author>
+				<sponsor >
+				<persName >Adriaan Lanni, ed.</persName>
+					<name >Athenian Law in its Democratic Context</name>
+					<orgName >Center for Hellenic Studies On-line Discussion Series</orgName>
+				</sponsor>
+			</titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dē mos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >March 27, 2003</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >initial markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  type='ancientAuthor'>Andocides</name></head>
+
+<p >This article was originally written for the online discussion series <soCalled >Athenian Law in its Democratic Context,</soCalled> organized by Adriaan Lanni and sponsored by Harvard University’s <xref  n='http://chs.harvard.edu' type='url'>Center for Hellenic Studies</xref>.</p>
+
+<p ><name  type='ancientAuthor'>Andocides</name> son of <name  type='person'>Leogoras</name> (ca. <dateRange  from='-440' to='-390'>440-post 391</dateRange>) came from a wealthy Athenian family and belonged to a <term ><xref  n='hetaireia' type='xref'>hetaireia</xref></term>, an oligarchic political club. <name  type='ancientAuthor'>Andocides</name> and his <term ><xref  n='hetaireia' type='xref'>hetaireia</xref></term> attained notoriety as a result of the <xref  n='Hermocopidae' type='xref'>Hermocopid</xref> conspiracy of <date  value='-415'>415</date>. One morning soon before the scheduled departure of the Sicilian expedition, the Athenians awoke to discover that the majority of the herms (ithyphallic stone pillars topped with the head of <name  type='god'>Hermes</name>, god of travelers) in <placeName  key='Athens'>Athens</placeName> had suffered mutilation. This, together with a report of the profanation of the Eleusinian Mysteries, threw <placeName  key='Athens'>Athens</placeName> into an uproar. Among those accused in connection with the two scandals were <name  type='ancientAuthor'>Andocides</name> and some of his relatives, including his father, who were thrown into prison to await condemnation. In return for a grant of immunity, <name  type='ancientAuthor'>Andocides</name> confessed that his <term ><xref  n='hetaireia' type='xref'>hetaireia</xref></term> had been responsible for the vandalism. Thus <name  type='ancientAuthor'>Andocides</name> and his relatives were spared, but a number of his friends were executed.</p>
+
+<p ><name  type='ancientAuthor'>Andocides</name>’ subsequent unpopularity led to the passage of the <soCalled ><term >Isotimides</term> decree,</soCalled> which barred anyone who had confessed to an act of impiety from entering the temples and <name  n='agora' type='site'>agora</name> of <placeName  key='Athens'>Athens</placeName>. As a result, <name  type='ancientAuthor'>Andocides</name> went into exile. He twice attempted to return to <placeName  key='Athens'>Athens</placeName> without success: once in <date  value='-411'>411</date>, during the regime of the <xref  n='Four Hundred' type='xref'>Four Hundred</xref>, and again after the restoration of the democracy. In support of his second attempt he delivered the speech <bibl  author='Andocides' n='Andoc. 2' work='Andoc. 2'><soCalled >On his Return</soCalled> (2)</bibl>. The <xref  n='Thirty Tyrants' type='xref'>Amnesty</xref> of <date  value='-403'>403</date> finally allowed <name  type='ancientAuthor'>Andocides</name> to return home; but in <date  value='-400'>400</date> he was put on trial for violating the <term >Isotimides</term> decree. He won an acquittal with his defense speech, <bibl  author='Andocides' n='Andoc. 1' work='Andoc. 1'><soCalled >On the Mysteries</soCalled> (1)</bibl>, which is one of our most valuable sources of information regarding the scandals of <date  value='-415'>415</date>.</p>
+
+<p >In <dateRange  from='-392' to='-391'>392/1</dateRange> <name  type='ancientAuthor'>Andocides</name> went to <placeName  key='Sparta'>Sparta</placeName> as a member of an Athenian embassy to discuss peace. Upon the return of the ambassadors, he delivered the speech <bibl  author='Andocides' n='Andoc. 3' work='Andoc. 3'><soCalled >On the Peace with the Spartans</soCalled> (3)</bibl> in support of <placeName  key='Sparta'>Sparta</placeName>’s offer. The Athenians rejected the offer; the ambassadors, facing accusations of corruption, fled the city. No subsequent details of <name  type='ancientAuthor'>Andocides</name>’ life are known. (See also <name  type='ancientGenre'>Oratory</name>.)</p>
+
+
+
+<byline >David D. Phillips</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

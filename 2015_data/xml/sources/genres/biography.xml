@@ -1,0 +1,73 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Biography</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  n='biography' type='ancientGenre'>Biography</name></head>
+<p > Biography was not a clearly defined genre in antiquity; there were many authors who wrote works that we could call <soCalled >biographical</soCalled>, and these differ greatly from one another. Some focus on the upbringing of and early influences on historical figures, such as <name  type='ancientAuthor'>Xenophon</name>’s <title >Cyropaedia</title> (<title >The Education of Cyrus</title>) (<bibl  author='Xenophon' n='Xen. Cyrop. 1.1.1' work='Xen. Cyrop.'>Xen. Cyrop. 1.1.1</bibl>); others focus on political or military exploits, such as <name  type='ancientAuthor'>Arrian</name>'’ <title ><foreign  lang='la'>Anabasis Alexandri</foreign></title> (<title >The Expedition of <name  type='person'>Alexander</name></title>). Biographical sketches can appear in other genres—in <name  n='oratory' type='ancientGenre'>oratory</name>, such as the description of the Athenian general <name  type='person'>Leosthenes</name> in <name  type='ancientAuthor'>Hyperides</name>’ <title >Funeral Oration</title> (<bibl  author='Hyperides' n='Hyp. 6.1' work='Hyp. 6'>Hyp. 6.1</bibl>), or in works of <name  n='history' type='ancientGenre'>history</name>, such as the descriptions of the Spartan <name  type='person'>Pausanias</name> and the Athenian <name  type='person'>Themistocles</name> in <name  type='ancientAuthor'>Thucydides</name>’ history (see <bibl  author='Thucydides' n='Thuc. 1.95.'>Thuc. 1.95.</bibl>1; <bibl  author='Thucydides' n='Thuc. 1.14.3'>Thuc. 1.14.3</bibl>; <bibl  author='Thucydides' n='Thuc. 1.74.1'>Thuc. 1.74.1</bibl>). The most extensive surviving body of biographical works is <name  type='ancientAuthor'>Plutarch</name>’s <title >Parallel Lives</title>, biographies of famous Greeks and Romans, which focus on the moral character of their subjects but also provide valuable evidence for political <name  n='history' type='ancientGenre'>history</name>.</p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

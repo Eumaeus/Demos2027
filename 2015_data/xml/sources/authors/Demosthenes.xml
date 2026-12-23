@@ -1,0 +1,78 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Demosthenes</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >November 20, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Refining Tagging</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+<head ><name  type='ancientAuthor'>Demosthenes</name></head>
+<p ><xref  n='http://www.perseus.tufts.edu/cgi-bin/image?lookup=1997.99.0388' type='url'><figure  n='1997.99.0388.jpeg' rend='left'/></xref>
+<dateRange  from='-384' to='-322'>384-322 BCE</dateRange> (source: <bibl ><title >OCD</title><edition >3</edition></bibl>). <name  type='ancientAuthor'>Demosthenes</name> was one of the most prolific orators of the <dateRange  from='-399' to='-300'>4th century BCE</dateRange>, and arguably the greatest (see <name  n='oratory' type='ancientGenre'>Oratory</name>). His earliest speeches are for plaintiffs or defendants in private lawsuits. From the year <date  value='-355'>355</date> (when he wrote speeches for the prosecution off the politically prominent men <name  type='person'>Androtion</name> and <name  type='person'>Leptines</name> <note  place='inline' rend='bracket' resp='CWB'>see <bibl  author='Demosthenes' n='Dem. 22' work='Dem. 22'>Dem. 22</bibl>, <bibl  author='Demosthenes' n='Dem. 20' work='Dem. 20'>Dem. 20</bibl></note>), he became increasingly involved in the public business of the Athenian Democracy, writing and delivering speeches in trials with important political implications. After <date  value='-351'>351</date> many of <name  type='ancientAuthor'>Demosthenes</name>’ speeches are on the subject of <placeName  key='Athens'>Athens</placeName>’ policy toward <placeName  key='Macedonia'>Macedonia</placeName>, concerning which he came into conflict with <name  type='ancientAuthor'>Aeschines</name> on several notable occasions (cf. <bibl  author='Demosthenes' n='Dem. 18' work='Dem. 18'>Dem. 18</bibl>, <bibl  author='Demosthenes' n='Dem. 19' work='Dem. 19'>Dem. 19</bibl>, <bibl  author='Aeschines' n='Aeschin. 2' work='Aeschin. 2'>Aeschin. 2</bibl>, <bibl  author='Aeschines' n='Aeschin. 3' work='Aeschin. 3'>Aeschin. 3</bibl>). (See also the genre of <name  n='oratory' type='ancientGenre'>Oratory</name>.)</p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>

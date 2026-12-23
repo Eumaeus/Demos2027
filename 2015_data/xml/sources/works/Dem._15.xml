@@ -1,0 +1,79 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Dem. 15</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+<date >November 25, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+<item >Polished Markup</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+
+<head ><bibl  author='Demosthenes' n='Dem. 15' work='Dem. 15'>Dem. 15</bibl></head>
+<p >(<name  type='ancientAuthor'>Demosthenes</name>, <title >For the Liberty of the People of <placeName  key='Rhodes'>Rhodes</placeName></title>; see also <name  n='oratory' type='ancientGenre'>Oratory</name>). <placeName  key='Rhodes'>Rhodes</placeName> had been one of <placeName  key='Athens'>Athens</placeName>’ allies before the so-called <soCalled >Social War</soCalled>, in which <placeName  key='Rhodes'>Rhodes</placeName>, <placeName  key='Cos'>Cos</placeName>, and <placeName  key='Chios'>Chios</placeName> revolted against Athenian control. After the war ended, in <date  value='-355'>355 BCE</date>, <name  type='person'>Mausolus</name> the satrap (governer ruling on behalf of the Persian King) of <placeName  key='Caria'>Caria</placeName>, intervened in Rhodian affairs and established a oligarchic government. The democratic party at <placeName  key='Rhodes'>Rhodes</placeName> appealed to <placeName  key='Athens'>Athens</placeName> to help. In this speech, probably delivered in <date  value='-351'>351 BCE</date>, <name  type='ancientAuthor'>Demosthenes</name> attempts to convince the Athenian <xref  n='Assembly' type='xref'>Assembly</xref> to help reestablish democracy on <placeName  key='Rhodes'>Rhodes</placeName>. The speech was unsuccessful, perhaps because the Athenians did not dare to risk a war with <placeName  key='Caria'>Caria</placeName> and the Persians. (Source for dates: <bibl >J.H. Vince, <title >Demosthenes I</title> [Cambridge, Mass.; Loeb Classical Library; 1930] 411</bibl>). </p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+
+</body>
+</text>
+</TEI.2>

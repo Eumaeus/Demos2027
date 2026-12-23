@@ -1,0 +1,78 @@
+<TEI.2 >
+<teiHeader >
+<fileDesc >
+  <titleStmt >
+    <title >Aristot. Ath. Pol.</title>
+    <author >Christopher W. Blackwell</author>
+  </titleStmt>
+			<extent >under 1Mb</extent>
+			<publicationStmt >
+				<publisher >
+					<orgName >The Stoa: a consortium for electronic publication in the humanities</orgName>
+					<xref  n='http://www.stoa.org' type='url'>www.stoa.org</xref>
+				</publisher>
+				<authority ><name >A. Mahoney and R. Scaife, edd.</name></authority>
+			</publicationStmt>
+			<seriesStmt >
+				<title >Dēmos: Classical Athenian Democracy</title>
+				<respStmt >
+					<resp >
+						<persName >C.W. Blackwell, ed.</persName>
+					</resp>
+				</respStmt>
+			</seriesStmt>
+			<sourceDesc >
+				<p >File created electronically.</p>
+			</sourceDesc>
+		</fileDesc>
+<encodingDesc >
+  <refsDecl >
+		<p />
+  </refsDecl>
+</encodingDesc>
+
+<profileDesc >
+<langUsage >
+<language  id='en'>English</language>
+<language  id='la'>Latin</language>
+<language  id='grc'>Greek</language>
+</langUsage>
+</profileDesc>
+
+<revisionDesc >
+	<change >
+		<date >April 8, 2003</date>
+		<respStmt >
+			<name >Christopher W. Blackwell</name>
+			<resp >markup</resp>
+		</respStmt>
+		<item >Fixed tagging and ref to DTD</item>
+	</change>
+
+
+<change >
+  <date >November 24, 2002</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Tagging</item>
+</change>
+<change >
+  <date >10-Nov-02</date><respStmt ><name >Christopher W. Blackwell</name><resp /></respStmt>
+  <item >Initial Markup</item>
+</change>
+</revisionDesc>
+</teiHeader>
+
+<text >
+<body >
+
+
+<div0  n='Description' type='Description'>
+
+<head ><bibl  author='Aristotle' n='Aristot. Ath. Pol.' work='Aristot. Ath. Pol.'>Aristot. <title >Ath. Pol.</title></bibl> </head>
+<p >(<name  type='ancientAuthor'>Aristotle</name>, <title >Constitution of the Athenians</title>; see also <name  n='philosophy' type='ancientGenre'>philosophy</name>). According to <name  type='ancientAuthor'>Hesychius</name>, <name  type='ancientAuthor'>Aristotle</name> wrote <cit ><bibl  n='V. Rose, Teubner ed. of Aristotle's fragments, p. 16'/><quote >descriptions of the constitutions of individual cities, democracies, oligarchies, aristocracies, and tyrannies, 158 of them.</quote></cit> (<foreign  lang='grc'>πολιτείας πόλεων ἰδιωτικῶν καὶ δημοκρατικῶν καὶ ὀλιγαρξικῶν καὶ ἀριστροκρατικῶν καὶ τυραννικῶν ρνη</foreign>) (Source, <bibl  n='V. Rose, Teubner ed. of Aristotle's fragments, p. 16'>V. Rose, Teubner ed. of Aristotle's fragments, p. 16</bibl>). Of these, only this one, the <title >Constitution of the Athenians</title>, survives today. It comes to us in two major papyrus fragments, the first (P. Berol. 163) was acquired in <date  value='1859'>1859</date>, and the second (P. Lond. 131) in <date  value='1888'>1888</date>. Both papyri date from the <dateRange  from='100' to='199'>2nd century CE</dateRange>, although the text they contain was more than four hundred years older. The work itself is a short history of government at <placeName  key='Athens'>Athens</placeName>, followed by a description of how the Athenian democracy operated at the time that the text was originally written. The <title >Constitution of the Athenians</title>, or <bibl  author='Aristotle' n='Aristot. Ath. Pol.' work='Aristot. Ath. Pol.'><title >Ath. Pol.</title></bibl>, seems to have been written after <date  value='-334'>334 BCE</date> and before <date  value='-322'>322 BCE</date>. Scholars do not agree on whether its author was <name  type='ancientAuthor'>Aristotle</name> himself, or a member of <name  type='ancientAuthor'>Aristotle</name>'s school at Athens, but as P.J. Rhodes points out, this question is more important to students of <name  type='ancientAuthor'>Aristotle</name> than it is to students of Athenian history.(Source, <bibl >P.J. Rhodes, <title >A Commentary on the Aristotelian Athenaion Politeia</title> [Oxford, 1981], especially pp. 1-5, 51-53, 58-63</bibl>). For the sake of convenience, we will refer to <name  type='ancientAuthor'>Aristotle</name> as the author of the <title >Constitution of the Athenians</title>.</p>
+<byline >Christopher Blackwell</byline>
+</div0>
+
+
+</body>
+</text>
+</TEI.2>
